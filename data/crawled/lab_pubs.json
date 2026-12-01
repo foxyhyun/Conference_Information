@@ -1,6 +1,6 @@
 {
   "source": "https://gistnpl.github.io/gist-neurophotonicslab/publication/",
-  "crawledAt": "2026-11-20T10:39:05.240Z",
+  "crawledAt": "2026-12-01T15:03:09.463Z",
   "items": [
     {
       "type": "journal",
@@ -40,6 +40,134 @@
       "year": 2026,
       "title": "Ultra High Frequency–Low Intensity Magnetic Stimulation Enhances Functional Recovery in a Rat Model for Chronic Capsule Infarct",
       "note": "IEEE Transactions on Neural Systems and Rehabilitation Engineering (2026). DOI: 10.1109/TNSRE.2026.3683434",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "Neuroscience 2026",
+      "year": 2026,
+      "title": "Motif-based hierarchical rule inference in recurrent neural networks",
+      "note": "November 14–18, 2026, Washington, D.C., USA",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "13th Asian Pacific Conference on Medical and Biological Engineering (APCMBE 2026)",
+      "year": 2026,
+      "title": "Structured Integration Replaces Hyper-Synchrony During in-vitro Cortical Network Development",
+      "note": "November 4–7, 2026, Daegu, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "K-Brain 2026, 29th Annual Meeting of the Korean Society for Brain and Neural Sciences (KSBNS)",
+      "year": 2026,
+      "title": "Diabetic Neuropathic Pain Remodels Astrocyte–Neuron Signaling and Fragments Mesoscale Spinal Cord Electrophysiological Network Activity",
+      "note": "September 6–8, 2026, Daejeon Convention Center, Daejeon, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "K-Brain 2026, 29th Annual Meeting of the Korean Society for Brain and Neural Sciences (KSBNS)",
+      "year": 2026,
+      "title": "Hippocampal microcircuit remodeling underlies network dysfunction and behavioral alterations in diabetic neuropathic pain",
+      "note": "September 8, 2026, Daejeon Convention Center, Daejeon, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "K-Brain 2026, 29th Annual Meeting of the Korean Society for Brain and Neural Sciences (KSBNS)",
+      "year": 2026,
+      "title": "Three-dimensional characterization of lymphatic and blood vasculature around dorsal root ganglion",
+      "note": "September 8, 2026, Daejeon Convention Center, Daejeon, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "Annual Meeting of the Korean Society for Computational Neuroscience",
+      "year": 2026,
+      "title": "Spatial Distribution of Induced Electric Fields in a Whole-Body Mouse Model under kHz-Range Magnetic Stimulation",
+      "note": "September 5, 2026, KAIST, Daejeon, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "20th International Symposium on Aging (ISA)",
+      "year": 2026,
+      "title": "Mesoscale Electrophysiology Reveals Heterotypic Functionality Divergence in Alzheimer's Disease",
+      "note": "June 12, 2026, Gochang Wellpark Hotel, Gochang, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "20th International Symposium on Aging (ISA)",
+      "year": 2026,
+      "title": "Peripheral Lymphatic Remodeling and Neuroinflammatory Alterations in APP Knock-in Models of Alzheimer's Disease",
+      "note": "June 12, 2026, Gochang, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "20th International Symposium on Aging (ISA)",
+      "year": 2026,
+      "title": "Neuroimmune Crosstalk in Chronic Pain: The Emerging Role of IGFBPL1 Signaling",
+      "note": "June 12, 2026, Gochang, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "Annual Meeting of the Korean Society of Cerebral Blood Flow and Metabolism (KSCBFM)",
+      "year": 2026,
+      "title": "Alzheimer's Model Mice Show Behavioral Impairment Linked to Brain Network Remodeling and Neuroinflammation",
+      "note": "May 29–30, 2026, Ewha Womans University, Seoul, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "Annual Meeting of the Korean Society of Cerebral Blood Flow and Metabolism (KSCBFM)",
+      "year": 2026,
+      "title": "Brain–Peripheral Lymphatic Alterations and Neuroinflammatory Remodeling in APP Knock-in Alzheimer’s Disease Mouse Models",
+      "note": "May 29–30, 2026, Seoul, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "The Korean Society of Medical & Biological Engineering (KOSOMBE) Spring Annual Meeting",
+      "year": 2026,
+      "title": "Influence of Hierarchical Task Inference on Representational Dynamics in Healthy and Aging-like RNNs under Hidden-Rule Conditions",
+      "note": "May 7–9, 2026, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "KOSOMBE Spring Annual Meeting",
+      "year": 2026,
+      "title": "Label-Free Detection of Active Cells in Calcium Imaging Using Spatiotemporal Masked Autoencoder",
+      "note": "May 7–9, 2026, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "KOSOMBE Spring Annual Meeting",
+      "year": 2026,
+      "title": "Unsupervised Active Cell Detection in Calcium Imaging via Isolation Forest Anomaly Scoring",
+      "note": "May 7–9, 2026, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "KOSOMBE Spring Annual Meeting",
+      "year": 2026,
+      "title": "Motion Sequencing (MoSeq) based Decomposition of Behavioral Deviations under Pharmacological Perturbation",
+      "note": "May 7–9, 2026, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "KOSOMBE Spring Annual Meeting",
+      "year": 2026,
+      "title": "Exercise attenuates progressive cortical EEG asymmetry in a Parkinson’s disease mouse model",
+      "note": "May 7–9, 2026, Jeju, South Korea",
       "doi": ""
     },
     {
@@ -104,6 +232,62 @@
       "year": 2025,
       "title": "Comments on high-speed mesoscale light-field microscopy",
       "note": "Vol. 2(2), Article 023001. DOI: 10.3788/AI.2025.30002",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "19th International Symposium for Aging (ISA)",
+      "year": 2025,
+      "title": "Age-Related Reorganization of Shared Neural Variability and Readout Alignment During Cognitive Control",
+      "note": "November 2025, Gwangju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "KOSOMBE Fall Annual Meeting",
+      "year": 2025,
+      "title": "Spectral Graph Theoretical Characterization of Cortical Neuronal Networks using HD-MEA",
+      "note": "Gimhae, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "SPIE Advanced Biophotonics Conference",
+      "year": 2025,
+      "title": "Design and Optimization of an Animal-Inspired Vision System: Leveraging Vertical Pupil Dynamics for Enhanced Focus and Natural Blurring",
+      "note": "October 31, 2025, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "SPIE Advanced Biophotonics Conference",
+      "year": 2025,
+      "title": "Kilohertz-Rate Dual-Mode Imaging of Neuronal and Vascular Dynamics with an Event-Based Camera",
+      "note": "October 30, 2025, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "SPIE Advanced Biophotonics Conference",
+      "year": 2025,
+      "title": "Light-field Deep Learning Platform with High Depth-of-view and Cellular Resolution Towards Organoid Imaging",
+      "note": "October 30, 2025, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "SPIE Advanced Biophotonics Conference",
+      "year": 2025,
+      "title": "Event-based Imaging of Neuronal and Vascular Dynamics in Vivo",
+      "note": "October 29, 2025, Jeju, South Korea",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "Brain & Brain PET 2025",
+      "year": 2025,
+      "title": "IGFBPL1 in Nociceptive Neurons Drives Neuropathic Pain through IGF1R Signaling",
+      "note": "June 4, 2025, Seoul, South Korea",
       "doi": ""
     },
     {

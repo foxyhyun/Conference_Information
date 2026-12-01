@@ -1,11 +1,11 @@
 {
-  "crawledAt": "2026-11-20T10:39:05.240Z",
+  "crawledAt": "2026-12-01T15:03:09.463Z",
   "discovered": [
     "ACCV",
     "3DV",
     "CHIL"
   ],
-  "wikicfpNew": 1,
+  "wikicfpNew": 17,
   "scraped": [
     "midl",
     "isbi",
@@ -18,6 +18,48 @@
   ],
   "noticesNew": 0,
   "changes": [
+    {
+      "venue": "WACV",
+      "year": 2027,
+      "label": "notification (First round)",
+      "kind": "changed",
+      "prev": "2026-10-10T11:59:59.000Z",
+      "at": "2026-10-15T11:59:59.000Z",
+      "when": "2026-12-01"
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2026,
+      "label": "abstract",
+      "kind": "changed",
+      "prev": "2026-05-05T11:59:00.000Z",
+      "at": "2026-05-05T11:59:59.000Z",
+      "when": "2026-12-01"
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2026,
+      "label": "rebuttal",
+      "kind": "new",
+      "at": "2026-08-04T11:59:59.000Z",
+      "when": "2026-12-01"
+    },
+    {
+      "venue": "MIDL",
+      "year": 2027,
+      "label": "Full paper submission deadline: 04 December",
+      "kind": "new",
+      "at": "2026-12-12T11:59:00.000Z",
+      "when": "2026-12-01"
+    },
+    {
+      "venue": "CLEO",
+      "year": 2027,
+      "label": "Deadline Extended",
+      "kind": "new",
+      "at": "2026-12-01T07:59:00.000Z",
+      "when": "2026-12-01"
+    },
     {
       "venue": "ANIMMA",
       "year": 2027,

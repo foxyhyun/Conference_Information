@@ -11,8 +11,8 @@
         },
         {
           "type": "paper",
-          "label": "Full paper submission deadline",
-          "at": "2026-12-05T11:59:00.000Z"
+          "label": "Full paper submission deadline: 04 December",
+          "at": "2026-12-12T11:59:00.000Z"
         },
         {
           "type": "rebuttal",
@@ -112,9 +112,9 @@
       "link": "https://cleoconference.org/2027-call-for-papers/",
       "deadlines": [
         {
-          "type": "abstract",
-          "label": "Abstract and Summary Submission Deadline",
-          "at": "2026-11-24T07:59:00.000Z"
+          "type": "paper",
+          "label": "Deadline Extended",
+          "at": "2026-12-01T07:59:00.000Z"
         }
       ],
       "source": "scraped"

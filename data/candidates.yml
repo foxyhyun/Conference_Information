@@ -96,19 +96,6 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203789
   hidden: false
   first_seen: '2026-11-17'
-- eventid: 203483
-  name: PAKDD 2027
-  full: 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining
-  when: Jun 29, 2027 - Jul 2, 2027
-  where: Wellington, New Zealand
-  deadline: '2026-11-20'
-  categories:
-    - machine learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203483
-  hidden: false
-  first_seen: '2026-11-17'
 - eventid: 202479
   name: SIGEM 2026
   full: 12th International Conference on Signal, Image Processing and Embedded Systems
@@ -121,19 +108,6 @@
     - imgproc
     - dl
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202479
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 195488
-  name: CCITT 2027
-  full: 6th International Conference on Computing and Information Technology Trends
-  when: Mar 30, 2027 - Mar 31, 2027
-  where: Virtual Conference
-  deadline: '2026-11-20'
-  categories:
-    - machine learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195488
   hidden: false
   first_seen: '2026-11-17'
 - eventid: 202539
@@ -149,52 +123,6 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202539
   hidden: false
   first_seen: '2026-11-17'
-- eventid: 191645
-  name: CRPS 2026
-  full: 4th International Conferences in Clinical Research and Pharmaceutical Sciences
-  when: Dec 29, 2026 - Dec 30, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-    - image processing
-    - biomedical engineering
-  fields:
-    - medai
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191645
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191850
-  name: VCOI 2026
-  full: 4th International Conference on Vision and Computational Intelligence
-  when: Dec 29, 2026 - Dec 30, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-    - deep learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191850
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191851
-  name: CGASP 2026
-  full: 4th International Conference on Computer Graphics, Animation & Signal Processing
-  when: Dec 29, 2026 - Dec 30, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-    - bioinformatics
-    - image processing
-  fields:
-    - biomed
-    - imgproc
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191851
-  hidden: false
-  first_seen: '2026-11-17'
 - eventid: 191275
   name: ICCCT 2027
   full: 9th International Conference on Communication & Computational Technologies
@@ -206,50 +134,6 @@
   fields:
     - dl
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191275
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 192039
-  name: NATAP 2027
-  full: 10th International Conference on Natural Language Processing and Trends
-  when: Jan 30, 2027 - Jan 31, 2027
-  where: Copenhagen, Denmark
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-    - deep learning
-    - machine learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192039
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 201239
-  name: AISCA 2027
-  full: 11th International Conference on Artificial Intelligence, Soft Computing and Applications
-  when: Jan 23, 2027 - Jan 24, 2027
-  where: Zurich, Switzerland
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-    - image processing
-    - deep learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201239
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 192130
-  name: CSTY 2026
-  full: 12th International Conference on Computer Science and Information Technology
-  when: Dec 26, 2026 - Dec 27, 2026
-  where: Dubai, UAE
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-    - image processing
-  fields:
-    - imgproc
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192130
   hidden: false
   first_seen: '2026-11-17'
 - eventid: 199639
@@ -266,20 +150,6 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199639
   hidden: false
   first_seen: '2026-11-17'
-- eventid: 191360
-  name: SCM  2026
-  full: 9th International Conference on Soft Computing, Control and Mathematics
-  when: Dec 30, 2026 - Dec 31, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-    - image processing
-  fields:
-    - imgproc
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191360
-  hidden: false
-  first_seen: '2026-11-17'
 - eventid: 191584
   name: IJFCST 2026
   full: International Journal in Foundations of Computer Science & Technology
@@ -291,62 +161,6 @@
   fields:
     - dl
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191584
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191585
-  name: CSML  2027
-  full: 5th International Conference on Computer Science and Machine Learning
-  when: Jan 23, 2027 - Jan 24, 2027
-  where: Zurich, Switzerland
-  deadline: '2026-11-21'
-  categories:
-    - computer vision
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191585
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 192129
-  name: AI 2026
-  full: International Conference on Artificial Intelligence and Applications
-  when: Dec 26, 2026 - Dec 27, 2026
-  where: Dubai, UAE
-  deadline: '2026-11-21'
-  categories:
-    - image processing
-  fields:
-    - imgproc
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192129
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 192361
-  name: ISPR 2027
-  full: 13th International Conference on Image and Signal Processing
-  when: Jan 30, 2027 - Jan 31, 2027
-  where: Copenhagen, Denmark
-  deadline: '2026-11-21'
-  categories:
-    - image processing
-    - machine learning
-  fields:
-    - imgproc
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192361
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191507
-  name: AIMLNET 2026
-  full: 6th International conference on AI, Machine Learning in Communications and Networks
-  when: Dec 26, 2026 - Dec 27, 2026
-  where: Dubai, UAE
-  deadline: '2026-11-21'
-  categories:
-    - image processing
-  fields:
-    - imgproc
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191507
   hidden: false
   first_seen: '2026-11-17'
 - eventid: 199638
@@ -362,60 +176,6 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199638
   hidden: false
   first_seen: '2026-11-17'
-- eventid: 191688
-  name: SEAPP  2026
-  full: 15th International Conference on Software Engineering and Applications
-  when: Dec 19, 2026 - Dec 20, 2026
-  where: Sydney, Australia
-  deadline: '2026-11-21'
-  categories:
-    - image processing
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191688
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 199836
-  name: SIPO 2027
-  full: 11th International Conference on Signal, Image Processing
-  when: Jan 23, 2027 - Jan 24, 2027
-  where: Zurich, Switzerland
-  deadline: '2026-11-21'
-  categories:
-    - image processing
-  fields:
-    - imgproc
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199836
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 200313
-  name: AUEN  2027
-  full: 6th International Conference on Automation and Engineering
-  when: Mar 30, 2027 - Mar 31, 2027
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - deep learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200313
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191741
-  name: AIDDS  2026
-  full: 12th International Conference on AI Driven Data Systems
-  when: Dec 19, 2026 - Dec 20, 2026
-  where: Sydney, Australia
-  deadline: '2026-11-21'
-  categories:
-    - deep learning
-    - machine learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191741
-  hidden: false
-  first_seen: '2026-11-17'
 - eventid: 199700
   name: IJSCAI 2026
   full: International Journal on Soft Computing, Artificial Intelligence and Applications
@@ -428,19 +188,6 @@
   fields:
     - dl
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199700
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191990
-  name: MLIoT  2026
-  full: 4th International Conference on Machine Learning and IoT
-  when: Dec 29, 2026 - Dec 30, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - deep learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191990
   hidden: false
   first_seen: '2026-11-17'
 - eventid: 195331
@@ -470,20 +217,6 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192038
   hidden: false
   first_seen: '2026-11-17'
-- eventid: 199892
-  name: NLDML 2027
-  full: 6th International Conference on NLP, Data Mining and Machine Learning
-  when: Mar 30, 2027 - Mar 31, 2027
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - deep learning
-    - machine learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199892
-  hidden: false
-  first_seen: '2026-11-17'
 - eventid: 191647
   name: IJCSITY 2026
   full: International Journal of Computational Science and Information Technology
@@ -510,199 +243,6 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195089
   hidden: false
   first_seen: '2026-11-17'
-- eventid: 192456
-  name: RTEE  2026
-  full: 12th International Conference on Recent Trends in Electrical Engineering
-  when: Dec 30, 2026 - Dec 31, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - biomedical engineering
-  fields:
-    - medai
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192456
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 201306
-  name: EDUTEC  2027
-  full: 6th International Conference on Education and Technology
-  when: Mar 30, 2027 - Mar 31, 2027
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - biomedical engineering
-    - bioinformatics
-    - machine learning
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201306
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 203625
-  name: BIOEN 2027
-  full: 10th International Conference on Biomedical Engineering and Science
-  when: Mar 30, 2027 - Mar 31, 2027
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - biomedical engineering
-    - bioinformatics
-  fields:
-    - medai
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203625
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191506
-  name: CCSEAI 2026
-  full: 3rd International Conference on Computer Science, Engineering and AI
-  when: Dec 30, 2026 - Dec 31, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - biomed
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191506
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191553
-  name: MEDS  2026
-  full: 9th International Conference on Medical Sciences
-  when: Dec 30, 2026 - Dec 31, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - medai
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191553
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 195388
-  name: SOEA  2027
-  full: 11th International Conference on Software Engineering and Applications
-  when: Jan 23, 2027 - Jan 24, 2027
-  where: Zurich, Switzerland
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195388
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191883
-  name: ARIN 2027
-  full: 13th International Conference on Artificial Intelligence
-  when: Jan 30, 2027 - Jan 31, 2027
-  where: Copenhagen, Denmark
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - biomed
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191883
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191991
-  name: CEEE 2026
-  full: 7th International Conference on Applied Control, Electrical and Electronics Engineering
-  when: Dec 29, 2026 - Dec 30, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191991
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 192076
-  name: BIOS  2026
-  full: 12th International Conference on Bioinformatics & Biosciences
-  when: Dec 26, 2026 - Dec 27, 2026
-  where: Dubai, UAE
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192076
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 192324
-  name: MECN  2026
-  full: 7th International Conference on Mechanical Engineering
-  when: Dec 29, 2026 - Dec 30, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-    - deep learning
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192324
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 192808
-  name: BIOE 2026
-  full: 12th International Conference on Bioscience & Engineering
-  when: Dec 30, 2026 - Dec 31, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192808
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 194649
-  name: IJIST 2026
-  full: International Journal of Information Sciences and Techniques
-  when: N/A
-  where: N/A
-  deadline: '2026-11-21'
-  categories:
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194649
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 201167
-  name: RTME  2027
-  full: 12th International Conference on Recent Trends in Mechanical Engineering
-  when: Mar 30, 2027 - Mar 31, 2027
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - machine learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201167
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 191788
-  name: NLAICSE 2026
-  full: 3rd International Conference on NLP, AI, Computer Science & Engineering
-  when: Dec 30, 2026 - Dec 31, 2026
-  where: Virtual Conference
-  deadline: '2026-11-21'
-  categories:
-    - image processing
-    - bioinformatics
-  fields:
-    - biomed
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191788
-  hidden: false
-  first_seen: '2026-11-17'
 - eventid: 195010
   name: IJSPTM 2026
   full: International Journal of Security, Privacy and Trust Management
@@ -727,20 +267,6 @@
   fields:
     - dl
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195438
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 195439
-  name: DSA 2026
-  full: 7th International Conference on Data Science and Applications
-  when: Nov 27, 2026 - Nov 28, 2026
-  where: Zurich, Switzerland
-  deadline: '2026-11-21'
-  categories:
-    - deep learning
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195439
   hidden: false
   first_seen: '2026-11-17'
 - eventid: 201716
@@ -793,74 +319,6 @@
   fields:
     - dl
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191480
-  hidden: false
-  first_seen: '2026-11-20'
-- eventid: 192619
-  name: BINLP 2026
-  full: 6th International Conference on Big Data, IOT & NLP
-  when: Dec 26, 2026 - Dec 27, 2026
-  where: Dubai, UAE
-  deadline: '2026-11-21'
-  categories:
-    - machine learning
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192619
-  hidden: false
-  first_seen: '2026-11-20'
-- eventid: 199582
-  name: IJBB 2026
-  full: International Journal on Bioinformatics & Biosciences
-  when: N/A
-  where: N/A
-  deadline: '2026-11-22'
-  categories:
-    - biomedical engineering
-    - bioinformatics
-  fields:
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199582
-  hidden: false
-  first_seen: '2026-11-17'
-- eventid: 195150
-  name: SIPIJ 2026
-  full: 'Signal & Image Processing : An International Journal - H index - 33'
-  when: N/A
-  where: N/A
-  deadline: '2026-11-22'
-  categories:
-    - computer vision
-  fields:
-    - imgproc
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195150
-  hidden: false
-  first_seen: '2026-11-20'
-- eventid: 191992
-  name: IJNGN 2026
-  full: 15th International Conference on Digital Image Processing and Vision
-  when: N/A
-  where: N/A
-  deadline: '2026-11-22'
-  categories:
-    - computer vision
-  fields:
-    - imgproc
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191992
-  hidden: false
-  first_seen: '2026-11-20'
-- eventid: 191359
-  name: IJCSEA 2026
-  full: International Journal of Computer Science, Engineering and Applications
-  when: N/A
-  where: N/A
-  deadline: '2026-11-22'
-  categories:
-    - computer vision
-  fields:
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191359
   hidden: false
   first_seen: '2026-11-20'
 - eventid: 200097
@@ -936,6 +394,620 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200099
   hidden: false
   first_seen: '2026-11-17'
+- eventid: 204213
+  name: TPAD 2027
+  full: 'Trustworthy Perception for Autonomous Driving: Adversarial Robustness, Multimodal Fusion, and Foundation Models'
+  when: May 17, 2027 - May 17, 2027
+  where: Toronto, Canada
+  deadline: '2026-12-02'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204213
+  hidden: false
+  first_seen: '2026-12-01'
+- eventid: 203483
+  name: PAKDD 2027
+  full: 31st Pacific-Asia Conference on Knowledge Discovery and Data Mining
+  when: Jun 29, 2027 - Jul 2, 2027
+  where: Wellington, New Zealand
+  deadline: '2026-12-04'
+  categories:
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203483
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 195488
+  name: CCITT 2027
+  full: 6th International Conference on Computing and Information Technology Trends
+  when: Mar 30, 2027 - Mar 31, 2027
+  where: Virtual Conference
+  deadline: '2026-12-04'
+  categories:
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195488
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 200313
+  name: AUEN  2027
+  full: 6th International Conference on Automation and Engineering
+  when: Mar 30, 2027 - Mar 31, 2027
+  where: Virtual Conference
+  deadline: '2026-12-04'
+  categories:
+    - deep learning
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200313
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 199892
+  name: NLDML 2027
+  full: 6th International Conference on NLP, Data Mining and Machine Learning
+  when: Mar 30, 2027 - Mar 31, 2027
+  where: Virtual Conference
+  deadline: '2026-12-04'
+  categories:
+    - deep learning
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199892
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 201306
+  name: EDUTEC  2027
+  full: 6th International Conference on Education and Technology
+  when: Mar 30, 2027 - Mar 31, 2027
+  where: Virtual Conference
+  deadline: '2026-12-04'
+  categories:
+    - biomedical engineering
+    - bioinformatics
+    - machine learning
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201306
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 203625
+  name: BIOEN 2027
+  full: 10th International Conference on Biomedical Engineering and Science
+  when: Mar 30, 2027 - Mar 31, 2027
+  where: Virtual Conference
+  deadline: '2026-12-04'
+  categories:
+    - biomedical engineering
+    - bioinformatics
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203625
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 201167
+  name: RTME  2027
+  full: 12th International Conference on Recent Trends in Mechanical Engineering
+  when: Mar 30, 2027 - Mar 31, 2027
+  where: Virtual Conference
+  deadline: '2026-12-04'
+  categories:
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201167
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 201452
+  name: CEU 2027
+  full: 10th International Conference on Civil Engineering and Urban Planning
+  when: Mar 30, 2027 - Mar 31, 2027
+  where: Virtual Conference
+  deadline: '2026-12-04'
+  categories:
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201452
+  hidden: false
+  first_seen: '2026-12-01'
+- eventid: 191645
+  name: CRPS 2026
+  full: 4th International Conferences in Clinical Research and Pharmaceutical Sciences
+  when: Dec 29, 2026 - Dec 30, 2026
+  where: Virtual Conference
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+    - biomedical engineering
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191645
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191850
+  name: VCOI 2026
+  full: 4th International Conference on Vision and Computational Intelligence
+  when: Dec 29, 2026 - Dec 30, 2026
+  where: Virtual Conference
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191850
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191851
+  name: CGASP 2026
+  full: 4th International Conference on Computer Graphics, Animation & Signal Processing
+  when: Dec 29, 2026 - Dec 30, 2026
+  where: Virtual Conference
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - bioinformatics
+    - image processing
+  fields:
+    - biomed
+    - imgproc
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191851
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192039
+  name: NATAP 2027
+  full: 10th International Conference on Natural Language Processing and Trends
+  when: Jan 30, 2027 - Jan 31, 2027
+  where: Copenhagen, Denmark
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - deep learning
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192039
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 201239
+  name: AISCA 2027
+  full: 11th International Conference on Artificial Intelligence, Soft Computing and Applications
+  when: Jan 23, 2027 - Jan 24, 2027
+  where: Zurich, Switzerland
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201239
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192130
+  name: CSTY 2026
+  full: 12th International Conference on Computer Science and Information Technology
+  when: Dec 26, 2026 - Dec 27, 2026
+  where: Dubai, UAE
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - imgproc
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192130
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191585
+  name: CSML  2027
+  full: 5th International Conference on Computer Science and Machine Learning
+  when: Jan 23, 2027 - Jan 24, 2027
+  where: Zurich, Switzerland
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191585
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192129
+  name: AI 2026
+  full: International Conference on Artificial Intelligence and Applications
+  when: Dec 26, 2026 - Dec 27, 2026
+  where: Dubai, UAE
+  deadline: '2026-12-05'
+  categories:
+    - image processing
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192129
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192361
+  name: ISPR 2027
+  full: 13th International Conference on Image and Signal Processing
+  when: Jan 30, 2027 - Jan 31, 2027
+  where: Copenhagen, Denmark
+  deadline: '2026-12-05'
+  categories:
+    - image processing
+    - machine learning
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192361
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191507
+  name: AIMLNET 2026
+  full: 6th International conference on AI, Machine Learning in Communications and Networks
+  when: Dec 26, 2026 - Dec 27, 2026
+  where: Dubai, UAE
+  deadline: '2026-12-05'
+  categories:
+    - image processing
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191507
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191688
+  name: SEAPP  2026
+  full: 15th International Conference on Software Engineering and Applications
+  when: Dec 19, 2026 - Dec 20, 2026
+  where: Sydney, Australia
+  deadline: '2026-12-05'
+  categories:
+    - image processing
+    - bioinformatics
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191688
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 199836
+  name: SIPO 2027
+  full: 11th International Conference on Signal, Image Processing
+  when: Jan 23, 2027 - Jan 24, 2027
+  where: Zurich, Switzerland
+  deadline: '2026-12-05'
+  categories:
+    - image processing
+  fields:
+    - imgproc
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199836
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191741
+  name: AIDDS  2026
+  full: 12th International Conference on AI Driven Data Systems
+  when: Dec 19, 2026 - Dec 20, 2026
+  where: Sydney, Australia
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191741
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191990
+  name: MLIoT  2026
+  full: 4th International Conference on Machine Learning and IoT
+  when: Dec 29, 2026 - Dec 30, 2026
+  where: Virtual Conference
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191990
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 195388
+  name: SOEA  2027
+  full: 11th International Conference on Software Engineering and Applications
+  when: Jan 23, 2027 - Jan 24, 2027
+  where: Zurich, Switzerland
+  deadline: '2026-12-05'
+  categories:
+    - bioinformatics
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195388
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191883
+  name: ARIN 2027
+  full: 13th International Conference on Artificial Intelligence
+  when: Jan 30, 2027 - Jan 31, 2027
+  where: Copenhagen, Denmark
+  deadline: '2026-12-05'
+  categories:
+    - bioinformatics
+  fields:
+    - biomed
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191883
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191991
+  name: CEEE 2026
+  full: 7th International Conference on Applied Control, Electrical and Electronics Engineering
+  when: Dec 29, 2026 - Dec 30, 2026
+  where: Virtual Conference
+  deadline: '2026-12-05'
+  categories:
+    - bioinformatics
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191991
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192076
+  name: BIOS  2026
+  full: 12th International Conference on Bioinformatics & Biosciences
+  when: Dec 26, 2026 - Dec 27, 2026
+  where: Dubai, UAE
+  deadline: '2026-12-05'
+  categories:
+    - bioinformatics
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192076
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192324
+  name: MECN  2026
+  full: 7th International Conference on Mechanical Engineering
+  when: Dec 29, 2026 - Dec 30, 2026
+  where: Virtual Conference
+  deadline: '2026-12-05'
+  categories:
+    - bioinformatics
+    - deep learning
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192324
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192619
+  name: BINLP 2026
+  full: 6th International Conference on Big Data, IOT & NLP
+  when: Dec 26, 2026 - Dec 27, 2026
+  where: Dubai, UAE
+  deadline: '2026-12-05'
+  categories:
+    - machine learning
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192619
+  hidden: false
+  first_seen: '2026-11-20'
+- eventid: 195150
+  name: SIPIJ 2026
+  full: 'Signal & Image Processing : An International Journal - H index - 33'
+  when: N/A
+  where: N/A
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - imgproc
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195150
+  hidden: false
+  first_seen: '2026-11-20'
+- eventid: 191992
+  name: IJNGN 2026
+  full: 15th International Conference on Digital Image Processing and Vision
+  when: N/A
+  where: N/A
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191992
+  hidden: false
+  first_seen: '2026-11-20'
+- eventid: 191359
+  name: IJCSEA 2026
+  full: International Journal of Computer Science, Engineering and Applications
+  when: N/A
+  where: N/A
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - imgproc
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191359
+  hidden: false
+  first_seen: '2026-11-20'
+- eventid: 191951
+  name: AVC 2026
+  full: 'Advances in Vision Computing: An International Journal'
+  when: N/A
+  where: N/A
+  deadline: '2026-12-05'
+  categories:
+    - image processing
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191951
+  hidden: false
+  first_seen: '2026-12-01'
+- eventid: 199941
+  name: MLAIJ 2026
+  full: 'Machine Learning and Applications: An International Journal'
+  when: N/A
+  where: N/A
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199941
+  hidden: false
+  first_seen: '2026-12-01'
+- eventid: 194910
+  name: NMCO 2027
+  full: 13th International Conference on Networks, Mobile Communication
+  when: Jan 30, 2027 - Jan 31, 2027
+  where: Copenhagen, Denmark
+  deadline: '2026-12-05'
+  categories:
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194910
+  hidden: false
+  first_seen: '2026-12-01'
+- eventid: 191360
+  name: SCM  2026
+  full: 9th International Conference on Soft Computing, Control and Mathematics
+  when: Dec 30, 2026 - Dec 31, 2026
+  where: Virtual Conference
+  deadline: '2026-12-06'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191360
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192456
+  name: RTEE  2026
+  full: 12th International Conference on Recent Trends in Electrical Engineering
+  when: Dec 30, 2026 - Dec 31, 2026
+  where: Virtual Conference
+  deadline: '2026-12-06'
+  categories:
+    - biomedical engineering
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192456
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191506
+  name: CCSEAI 2026
+  full: 3rd International Conference on Computer Science, Engineering and AI
+  when: Dec 30, 2026 - Dec 31, 2026
+  where: Virtual Conference
+  deadline: '2026-12-06'
+  categories:
+    - bioinformatics
+  fields:
+    - biomed
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191506
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191553
+  name: MEDS  2026
+  full: 9th International Conference on Medical Sciences
+  when: Dec 30, 2026 - Dec 31, 2026
+  where: Virtual Conference
+  deadline: '2026-12-06'
+  categories:
+    - bioinformatics
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191553
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 192808
+  name: BIOE 2026
+  full: 12th International Conference on Bioscience & Engineering
+  when: Dec 30, 2026 - Dec 31, 2026
+  where: Virtual Conference
+  deadline: '2026-12-06'
+  categories:
+    - bioinformatics
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192808
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 194649
+  name: IJIST 2026
+  full: International Journal of Information Sciences and Techniques
+  when: N/A
+  where: N/A
+  deadline: '2026-12-06'
+  categories:
+    - bioinformatics
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194649
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 191788
+  name: NLAICSE 2026
+  full: 3rd International Conference on NLP, AI, Computer Science & Engineering
+  when: Dec 30, 2026 - Dec 31, 2026
+  where: Virtual Conference
+  deadline: '2026-12-06'
+  categories:
+    - image processing
+    - bioinformatics
+  fields:
+    - biomed
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191788
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 199582
+  name: IJBB 2026
+  full: International Journal on Bioinformatics & Biosciences
+  when: N/A
+  where: N/A
+  deadline: '2026-12-11'
+  categories:
+    - biomedical engineering
+    - bioinformatics
+  fields:
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199582
+  hidden: false
+  first_seen: '2026-11-17'
+- eventid: 195439
+  name: SAIM  2027
+  full: 8th International Conference on Soft Computing, Artificial Intelligence and Machine Learning
+  when: Feb 27, 2027 - Feb 28, 2027
+  where: Vancouver, Canada
+  deadline: '2026-12-15'
+  categories:
+    - deep learning
+    - bioinformatics
+  fields:
+    - biomed
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195439
+  hidden: false
+  first_seen: '2026-11-17'
 - eventid: 203438
   name: META 2027
   full: META 2027, 17th International Conference on Metamaterials, Photonic Crystals & Plasmonics
@@ -963,22 +1035,6 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203154
   hidden: false
   first_seen: '2026-11-17'
-- eventid: 203994
-  name: CVIP 2026
-  full: IEEE 2026 3rd International Conference on Computer Vision, Image Processing and Computational Imaging
-  when: Dec 18, 2026 - Dec 20, 2026
-  where: Yinchuan, China
-  deadline: '2026-11-18'
-  categories:
-    - computer vision
-    - image processing
-  fields:
-    - imgproc
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203994
-  hidden: false
-  first_seen: '2026-11-17'
-  lowq: true
 - eventid: 191061
   name: IEEE-DSIS 2026
   full: 2026 IEEE 2nd International Conference on Data Science and Intelligent Systems (DSIS 2026)
@@ -1019,22 +1075,6 @@
   fields:
     - dl
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202910
-  hidden: false
-  first_seen: '2026-11-17'
-  lowq: true
-- eventid: 194576
-  name: SPIE IPMV 2027
-  full: SPIE--2027 9th International Conference on Image Processing and Machine Vision (IPMV 2027)
-  when: Jan 9, 2027 - Jan 11, 2027
-  where: Tokyo, Japan
-  deadline: '2026-11-20'
-  categories:
-    - computer vision
-    - image processing
-  fields:
-    - imgproc
-    - dl
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194576
   hidden: false
   first_seen: '2026-11-17'
   lowq: true
@@ -1096,22 +1136,6 @@
   fields:
     - imgproc
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200261
-  hidden: false
-  first_seen: '2026-11-17'
-  lowq: true
-- eventid: 199499
-  name: ICBEA 2027
-  full: IEEE--2027 11th International Conference on Biomedical Engineering and Applications (ICBEA 2027)
-  when: Mar 26, 2027 - Mar 29, 2027
-  where: Xi'an, China
-  deadline: '2026-11-20'
-  categories:
-    - medical imaging
-    - biomedical engineering
-  fields:
-    - medai
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199499
   hidden: false
   first_seen: '2026-11-17'
   lowq: true
@@ -1300,21 +1324,6 @@
   hidden: false
   first_seen: '2026-11-17'
   lowq: true
-- eventid: 199495
-  name: ICCCP 2027
-  full: 2027 16th International Conference on Chemistry and Chemical Process (ICCCP 2027)
-  when: Mar 3, 2027 - Mar 5, 2027
-  where: Sapporo, Japan
-  deadline: '2026-11-20'
-  categories:
-    - biomedical engineering
-  fields:
-    - medai
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199495
-  hidden: false
-  first_seen: '2026-11-17'
-  lowq: true
 - eventid: 203702
   name: EEICE 2026
   full: 2026 7th International Conference on Electrical, Electronic Information and Communication Engineering
@@ -1326,21 +1335,6 @@
   fields:
     - optics
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203702
-  hidden: false
-  first_seen: '2026-11-17'
-  lowq: true
-- eventid: 193059
-  name: ICHIH 2026
-  full: 2026 5th International Conference on Health Big Data and Intelligent Healthcare
-  when: Dec 25, 2026 - Dec 27, 2026
-  where: Hangzhou, China
-  deadline: '2026-11-20'
-  categories:
-    - bioinformatics
-  fields:
-    - medai
-    - biomed
-  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=193059
   hidden: false
   first_seen: '2026-11-17'
   lowq: true
@@ -1405,6 +1399,38 @@
   hidden: false
   first_seen: '2026-11-17'
   lowq: true
+- eventid: 203994
+  name: CVIP 2026
+  full: IEEE 2026 3rd International Conference on Computer Vision, Image Processing and Computational Imaging
+  when: Dec 18, 2026 - Dec 20, 2026
+  where: Yinchuan, China
+  deadline: '2026-12-03'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203994
+  hidden: false
+  first_seen: '2026-11-17'
+  lowq: true
+- eventid: 194576
+  name: SPIE IPMV 2027
+  full: SPIE--2027 9th International Conference on Image Processing and Machine Vision (IPMV 2027)
+  when: Jan 9, 2027 - Jan 11, 2027
+  where: Tokyo, Japan
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194576
+  hidden: false
+  first_seen: '2026-11-17'
+  lowq: true
 - eventid: 199955
   name: SPIE ICMIP 2027
   full: SPIE--2027 12th International Conference on Multimedia and Image Processing (ICMIP 2027)
@@ -1413,12 +1439,142 @@
   deadline: '2026-12-05'
   categories:
     - medical imaging
+    - image processing
+    - bioinformatics
   fields:
-    - medai
+    - biomed
     - imgproc
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199955
   hidden: false
   first_seen: '2026-11-17'
+  lowq: true
+- eventid: 195432
+  name: ICRMV 2027
+  full: 2027 11th International Conference on Robotics and Machine Vision (ICRMV 2027)
+  when: Mar 19, 2027 - Mar 21, 2027
+  where: Haining, China
+  deadline: '2026-12-05'
+  categories:
+    - computer vision
+    - image processing
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195432
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 199953
+  name: IEEE CSP 2027
+  full: IEEE--2027 11th International Conference on Cryptography, Security and Privacy (CSP 2027)
+  when: Mar 27, 2027 - Mar 30, 2027
+  where: Nagoya, Japan
+  deadline: '2026-12-05'
+  categories:
+    - image processing
+  fields:
+    - imgproc
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199953
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 200259
+  name: ICMSS 2027
+  full: IEEE--2027 the 11th International Conference on Management Engineering, Software Engineering and Service Sciences (ICMSS 2027)
+  when: Mar 19, 2027 - Mar 21, 2027
+  where: Hong Kong, China
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200259
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 194987
+  name: APCT--EI 2027
+  full: 2027 6th Asia-Pacific Computer Technologies Conference (APCT 2027)
+  when: Jan 15, 2027 - Jan 17, 2027
+  where: Jakarta, Indonesia
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194987
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 195433
+  name: ICRMV--EI 2027
+  full: 2027 11th International Conference on Robotics and Machine Vision (ICRMV 2027)
+  when: Mar 19, 2027 - Mar 21, 2027
+  where: Haining, China
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195433
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 202561
+  name: AITC 2027
+  full: 2027 9th International Artificial Intelligence Technology Conference (AITC 2027)
+  when: May 7, 2027 - May 9, 2027
+  where: Lianyungang, Jiangsu, China
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202561
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 194990
+  name: APIET 2027
+  full: IEEE--2027 2nd Asia-Pacific Intelligent Educational Technologies Conference (APIET 2027)
+  when: Jan 15, 2027 - Jan 17, 2027
+  where: Jakarta, Indonesia
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194990
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 202617
+  name: AIGT 2027
+  full: 2027 International Conference on Artificial Intelligence and Generation Technologies (AIGT 2027)
+  when: May 14, 2027 - May 16, 2027
+  where: Nanjing, China
+  deadline: '2026-12-05'
+  categories:
+    - deep learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202617
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 195389
+  name: IJCNC 2026
+  full: International Journal of Computer Networks & Communications - Scopus, ERA Indexed, H Index - 40
+  when: N/A
+  where: N/A
+  deadline: '2026-12-05'
+  categories:
+    - machine learning
+  fields:
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195389
+  hidden: false
+  first_seen: '2026-12-01'
   lowq: true
 - eventid: 201223
   name: IMIP--EI 2027
@@ -1429,6 +1585,7 @@
   categories:
     - medical imaging
     - biomedical engineering
+    - bioinformatics
   fields:
     - medai
     - biomed
@@ -1449,6 +1606,82 @@
     - medai
     - biomed
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201231
+  hidden: false
+  first_seen: '2026-11-17'
+  lowq: true
+- eventid: 195427
+  name: IEEE ICIGP 2027
+  full: IEEE--2027 10th International Conference on Image and Graphics Processing (ICIGP 2027)
+  when: Jan 15, 2027 - Jan 17, 2027
+  where: Shenzhen, China
+  deadline: '2026-12-10'
+  categories:
+    - computer vision
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195427
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 199931
+  name: SPIE ICCGV 2027
+  full: SPIE--2027 the Tenth International Conference on Computer Graphics and Virtuality (ICCGV 2027)
+  when: Mar 27, 2027 - Mar 29, 2027
+  where: Sapporo, Japan
+  deadline: '2026-12-10'
+  categories:
+    - computer vision
+  fields:
+    - imgproc
+    - dl
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199931
+  hidden: false
+  first_seen: '2026-12-01'
+  lowq: true
+- eventid: 193059
+  name: ICHIH 2026
+  full: 2026 5th International Conference on Health Big Data and Intelligent Healthcare
+  when: Dec 25, 2026 - Dec 27, 2026
+  where: Hangzhou, China
+  deadline: '2026-12-11'
+  categories:
+    - bioinformatics
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=193059
+  hidden: false
+  first_seen: '2026-11-17'
+  lowq: true
+- eventid: 199495
+  name: ICCCP 2027
+  full: 2027 16th International Conference on Chemistry and Chemical Process (ICCCP 2027)
+  when: Apr 8, 2027 - Apr 11, 2027
+  where: Hiroshima, Japan
+  deadline: '2026-12-15'
+  categories:
+    - biomedical engineering
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199495
+  hidden: false
+  first_seen: '2026-11-17'
+  lowq: true
+- eventid: 199499
+  name: ICBEA 2027
+  full: IEEE--2027 11th International Conference on Biomedical Engineering and Applications (ICBEA 2027)
+  when: Mar 26, 2027 - Mar 29, 2027
+  where: Xi'an, China
+  deadline: '2026-12-20'
+  categories:
+    - medical imaging
+    - biomedical engineering
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199499
   hidden: false
   first_seen: '2026-11-17'
   lowq: true
@@ -1528,4 +1761,19 @@
   link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202559
   hidden: false
   first_seen: '2026-11-17'
+  lowq: true
+- eventid: 202560
+  name: ICPPS 2027
+  full: 2027 12th International Conference on Pharmacy and Pharmaceutical Science (ICPPS 2027)
+  when: Aug 20, 2027 - Aug 23, 2027
+  where: Tokyo, Japan
+  deadline: '2027-02-20'
+  categories:
+    - biomedical engineering
+  fields:
+    - medai
+    - biomed
+  link: http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202560
+  hidden: false
+  first_seen: '2026-12-01'
   lowq: true

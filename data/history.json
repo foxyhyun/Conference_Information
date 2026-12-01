@@ -92,8 +92,10 @@
     "since": null
   },
   "wacv|2027|notification|notification (First round)": {
-    "at": "2026-10-10T11:59:59.000Z",
-    "since": null
+    "at": "2026-10-15T11:59:59.000Z",
+    "since": null,
+    "prev": "2026-10-10T11:59:59.000Z",
+    "changed_at": "2026-12-01T15:03:09.463Z"
   },
   "wacv|2027|notification|notification (Second round)": {
     "at": "2026-10-15T11:59:59.000Z",
@@ -108,8 +110,10 @@
     "since": null
   },
   "neurips|2026|abstract|abstract": {
-    "at": "2026-05-05T11:59:00.000Z",
-    "since": null
+    "at": "2026-05-05T11:59:59.000Z",
+    "since": null,
+    "prev": "2026-05-05T11:59:00.000Z",
+    "changed_at": "2026-12-01T15:03:09.463Z"
   },
   "neurips|2026|paper|paper": {
     "at": "2026-05-07T11:59:59.000Z",
@@ -902,5 +906,17 @@
   "animma|2027|registration|Early-bird registration": {
     "at": "2027-03-31T14:59:59.000Z",
     "since": "2026-11-20T10:39:05.240Z"
+  },
+  "neurips|2026|rebuttal|rebuttal": {
+    "at": "2026-08-04T11:59:59.000Z",
+    "since": "2026-12-01T15:03:09.463Z"
+  },
+  "midl|2027|paper|Full paper submission deadline: 04 December": {
+    "at": "2026-12-12T11:59:00.000Z",
+    "since": "2026-12-01T15:03:09.463Z"
+  },
+  "cleo|2027|paper|Deadline Extended": {
+    "at": "2026-12-01T07:59:00.000Z",
+    "since": "2026-12-01T15:03:09.463Z"
   }
 }
