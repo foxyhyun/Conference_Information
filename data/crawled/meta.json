@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-01T15:03:09.463Z",
+  "crawledAt": "2026-12-15T18:57:56.809Z",
   "discovered": [
     "ACCV",
     "3DV",
@@ -10,7 +10,6 @@
     "midl",
     "isbi",
     "embc",
-    "cleo",
     "optica-biophotonics",
     "sfn",
     "ohbm",
@@ -18,6 +17,64 @@
   ],
   "noticesNew": 0,
   "changes": [
+    {
+      "venue": "MICCAI",
+      "year": 2027,
+      "label": "abstract",
+      "kind": "new",
+      "at": "2027-02-12T11:59:59.000Z",
+      "when": "2026-12-15"
+    },
+    {
+      "venue": "MICCAI",
+      "year": 2027,
+      "label": "paper",
+      "kind": "new",
+      "at": "2027-02-26T11:59:59.000Z",
+      "when": "2026-12-15"
+    },
+    {
+      "venue": "MICCAI",
+      "year": 2027,
+      "label": "rebuttal",
+      "kind": "new",
+      "at": "2027-05-14T11:59:59.000Z",
+      "when": "2026-12-15"
+    },
+    {
+      "venue": "MICCAI",
+      "year": 2027,
+      "label": "notification",
+      "kind": "new",
+      "at": "2027-06-12T11:59:59.000Z",
+      "when": "2026-12-15"
+    },
+    {
+      "venue": "Optica Biophotonics Congress",
+      "year": 2027,
+      "label": "Deadline",
+      "kind": "changed",
+      "prev": "2026-12-08T17:00:00.000Z",
+      "at": "2026-12-22T17:00:00.000Z",
+      "when": "2026-12-15"
+    },
+    {
+      "venue": "OHBM",
+      "year": 2027,
+      "label": "The submission deadline was",
+      "kind": "new",
+      "at": "2026-12-15T04:59:00.000Z",
+      "when": "2026-12-15"
+    },
+    {
+      "venue": "IPIU",
+      "year": 2027,
+      "label": "논문제출 마감",
+      "kind": "changed",
+      "prev": "2026-12-18T14:59:00.000Z",
+      "at": "2026-12-28T14:59:00.000Z",
+      "when": "2026-12-15"
+    },
     {
       "venue": "WACV",
       "year": 2027,

@@ -412,8 +412,10 @@
     "since": null
   },
   "optica-biophotonics|2027|paper|Deadline": {
-    "at": "2026-12-08T17:00:00.000Z",
-    "since": null
+    "at": "2026-12-22T17:00:00.000Z",
+    "since": null,
+    "prev": "2026-12-08T17:00:00.000Z",
+    "changed_at": "2026-12-15T18:57:56.809Z"
   },
   "ecbo|2027|abstract|Abstract": {
     "at": "2027-01-28T04:55:59.000Z",
@@ -456,8 +458,10 @@
     "since": null
   },
   "ipiu|2027|paper|논문제출 마감": {
-    "at": "2026-12-18T14:59:00.000Z",
-    "since": null
+    "at": "2026-12-28T14:59:00.000Z",
+    "since": null,
+    "prev": "2026-12-18T14:59:00.000Z",
+    "changed_at": "2026-12-15T18:57:56.809Z"
   },
   "ipiu|2027|notification|심사 결과 통보": {
     "at": "2027-01-18T14:59:00.000Z",
@@ -918,5 +922,25 @@
   "cleo|2027|paper|Deadline Extended": {
     "at": "2026-12-01T07:59:00.000Z",
     "since": "2026-12-01T15:03:09.463Z"
+  },
+  "miccai|2027|abstract|abstract": {
+    "at": "2027-02-12T11:59:59.000Z",
+    "since": "2026-12-15T18:57:56.809Z"
+  },
+  "miccai|2027|paper|paper": {
+    "at": "2027-02-26T11:59:59.000Z",
+    "since": "2026-12-15T18:57:56.809Z"
+  },
+  "miccai|2027|rebuttal|rebuttal": {
+    "at": "2027-05-14T11:59:59.000Z",
+    "since": "2026-12-15T18:57:56.809Z"
+  },
+  "miccai|2027|notification|notification": {
+    "at": "2027-06-12T11:59:59.000Z",
+    "since": "2026-12-15T18:57:56.809Z"
+  },
+  "ohbm|2027|paper|The submission deadline was": {
+    "at": "2026-12-15T04:59:00.000Z",
+    "since": "2026-12-15T18:57:56.809Z"
   }
 }

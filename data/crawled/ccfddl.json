@@ -291,6 +291,11 @@
             "type": "paper",
             "label": "paper (ARR Submission)",
             "at": "2027-01-05T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (ARR Submission)",
+            "at": "2027-05-08T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -434,7 +439,7 @@
           {
             "type": "rebuttal",
             "label": "rebuttal",
-            "at": "2026-11-23T11:59:59.000Z"
+            "at": "2026-11-25T11:59:59.000Z"
           },
           {
             "type": "notification",
@@ -1003,7 +1008,7 @@
           {
             "type": "paper",
             "label": "paper",
-            "at": "2026-12-06T11:59:59.000Z"
+            "at": "2026-12-13T11:59:59.000Z"
           },
           {
             "type": "rebuttal",
@@ -1073,12 +1078,12 @@
           {
             "type": "paper",
             "label": "paper (Round 2)",
-            "at": "2026-12-02T11:59:59.000Z"
+            "at": "2026-12-16T11:59:59.000Z"
           },
           {
             "type": "notification",
             "label": "notification (Round 2)",
-            "at": "2026-12-21T11:59:59.000Z"
+            "at": "2027-01-16T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -1247,7 +1252,7 @@
       {
         "year": 2027,
         "link": "https://2027.eacl.org/",
-        "date": "March 9-14, 2027",
+        "date": "March 10-12, 2027",
         "place": "Athens, Greece",
         "timezone": "UTC-12",
         "deadlines": [
@@ -1366,19 +1371,24 @@
         "timezone": "AoE",
         "deadlines": [
           {
+            "type": "abstract",
+            "label": "abstract (Main track; phase 1 notification June 11; author response June 26-30.)",
+            "at": "2027-04-27T11:59:59.000Z"
+          },
+          {
             "type": "paper",
-            "label": "paper",
-            "at": "2027-04-15T11:59:59.000Z"
+            "label": "paper (Main track; phase 1 notification June 11; author response June 26-30.)",
+            "at": "2027-05-01T11:59:59.000Z"
           },
           {
             "type": "rebuttal",
-            "label": "rebuttal",
-            "at": "2027-06-19T11:59:59.000Z"
+            "label": "rebuttal (Main track; phase 1 notification June 11; author response June 26-30.)",
+            "at": "2027-07-01T11:59:59.000Z"
           },
           {
             "type": "notification",
-            "label": "notification",
-            "at": "2027-07-16T11:59:59.000Z"
+            "label": "notification (Main track; phase 1 notification June 11; author response June 26-30.)",
+            "at": "2027-07-17T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -2031,7 +2041,18 @@
         "date": "August 24-27, 2027",
         "place": "Linköping, Sweden",
         "timezone": "AoE",
-        "deadlines": [],
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-03-17T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-06-03T11:59:59.000Z"
+          }
+        ],
         "source": "ccfddl"
       }
     ]
@@ -2106,12 +2127,12 @@
           {
             "type": "rebuttal",
             "label": "rebuttal",
-            "at": "2027-02-09T11:59:59.000Z"
+            "at": "2027-02-24T11:59:59.000Z"
           },
           {
             "type": "notification",
             "label": "notification",
-            "at": "2027-02-27T11:59:59.000Z"
+            "at": "2027-03-20T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -2879,7 +2900,17 @@
           {
             "type": "paper",
             "label": "paper",
-            "at": "2027-04-11T11:59:59.000Z"
+            "at": "2027-04-10T11:59:59.000Z"
+          },
+          {
+            "type": "rebuttal",
+            "label": "rebuttal",
+            "at": "2027-06-22T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-07-13T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -3033,7 +3064,7 @@
           {
             "type": "paper",
             "label": "paper (Round 1)",
-            "at": "2026-11-16T11:59:59.000Z"
+            "at": "2026-11-02T11:59:59.000Z"
           },
           {
             "type": "notification",
@@ -3043,12 +3074,12 @@
           {
             "type": "paper",
             "label": "paper (Round 2)",
-            "at": "2026-12-02T11:59:59.000Z"
+            "at": "2026-12-16T11:59:59.000Z"
           },
           {
             "type": "notification",
             "label": "notification (Round 2)",
-            "at": "2027-01-02T11:59:59.000Z"
+            "at": "2027-01-16T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -3750,6 +3781,31 @@
             "type": "paper",
             "label": "paper",
             "at": "2026-02-26T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://www.auai.org/uai2027/",
+        "date": "August 17-19, 2027",
+        "place": "Toronto, Canada",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-02-27T11:59:59.000Z"
+          },
+          {
+            "type": "rebuttal",
+            "label": "rebuttal",
+            "at": "2027-05-08T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-06-02T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -4979,6 +5035,11 @@
             "type": "paper",
             "label": "paper",
             "at": "2026-08-23T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2026-09-16T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -5496,6 +5557,15 @@
           }
         ],
         "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://pacificgraphics2027.github.io/",
+        "date": "October 10-13, 2027",
+        "place": "Hong Kong, China",
+        "timezone": "AoE",
+        "deadlines": [],
+        "source": "ccfddl"
       }
     ]
   },
@@ -5535,6 +5605,26 @@
             "type": "paper",
             "label": "paper",
             "at": "2026-05-31T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://www.prcv.cn/",
+        "date": "October 15-17, 2027",
+        "place": "Dunhuang, China",
+        "timezone": "UTC+8",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-06-10T15:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-08-01T15:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -6091,6 +6181,31 @@
             "type": "notification",
             "label": "notification",
             "at": "2026-07-16T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://ieeevis.org/year/2027/welcome/",
+        "date": "November 7-12, 2027",
+        "place": "Chicago, Illinois, USA",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract",
+            "at": "2027-03-22T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-04-01T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-07-16T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -7505,7 +7620,7 @@
           {
             "type": "paper",
             "label": "paper",
-            "at": "2027-03-08T11:59:59.000Z"
+            "at": "2027-03-10T11:59:59.000Z"
           },
           {
             "type": "notification",
@@ -7848,7 +7963,7 @@
           {
             "type": "notification",
             "label": "notification (Research papers)",
-            "at": "2027-01-26T11:59:59.000Z"
+            "at": "2027-02-05T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -7879,6 +7994,58 @@
             "type": "notification",
             "label": "notification (Final and firm main conference deadline)",
             "at": "2026-05-18T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      }
+    ]
+  },
+  "DSC": {
+    "title": "DSC",
+    "full": "International Conference on Data Science in Cyberspace",
+    "sub": "DB",
+    "rank": {
+      "ccf": "N",
+      "core": "N",
+      "thcpl": "N"
+    },
+    "editions": [
+      {
+        "year": 2025,
+        "link": "https://dsc.pcl.ac.cn/2025/",
+        "date": "August 15-17, 2025",
+        "place": "Xiong’an, China",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2025-06-21T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2025-07-21T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      },
+      {
+        "year": 2026,
+        "link": "https://dsc.pcl.ac.cn/2026/",
+        "date": "November 6-8, 2026",
+        "place": "Qingdao, China",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2026-09-06T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2026-10-13T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -8647,7 +8814,7 @@
           {
             "type": "notification",
             "label": "notification",
-            "at": "2027-02-27T11:59:59.000Z"
+            "at": "2027-03-13T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -8740,7 +8907,23 @@
         "date": "August 30 - September 3, 2027",
         "place": "Eindhoven, The Netherlands",
         "timezone": "AoE",
-        "deadlines": [],
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract (Research track)",
+            "at": "2027-03-06T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Research track)",
+            "at": "2027-03-13T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Research track)",
+            "at": "2027-05-27T11:59:59.000Z"
+          }
+        ],
         "source": "ccfddl"
       }
     ]
@@ -8923,7 +9106,28 @@
         "date": "August 23-27, 2027",
         "place": "Honolulu, O‘ahu, Hawaii, USA",
         "timezone": "AoE",
-        "deadlines": [],
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract",
+            "at": "2027-04-02T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-04-09T11:59:59.000Z"
+          },
+          {
+            "type": "rebuttal",
+            "label": "rebuttal",
+            "at": "2027-05-21T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-06-25T11:59:59.000Z"
+          }
+        ],
         "source": "ccfddl"
       }
     ]
@@ -9417,6 +9621,72 @@
             "type": "notification",
             "label": "notification (round 4)",
             "at": "2027-03-13T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      }
+    ]
+  },
+  "SSTD": {
+    "title": "SSTD",
+    "full": "International Symposium on Spatial and Temporal Data",
+    "sub": "DB",
+    "rank": {
+      "ccf": "C",
+      "core": "B"
+    },
+    "editions": [
+      {
+        "year": 2025,
+        "link": "https://sstd2025.github.io/",
+        "date": "August 25-27, 2025",
+        "place": "Osaka, Japan",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract (Regular research papers; extended from April 27 / May 4, 2025)",
+            "at": "2025-05-12T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Regular research papers; extended from April 27 / May 4, 2025)",
+            "at": "2025-05-19T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Regular research papers; extended from April 27 / May 4, 2025)",
+            "at": "2025-07-02T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://sstdconf27.github.io/",
+        "date": "August 9-11, 2027",
+        "place": "Raleigh, North Carolina, USA",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract (Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD))",
+            "at": "2026-12-14T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD))",
+            "at": "2026-12-20T11:59:59.000Z"
+          },
+          {
+            "type": "abstract",
+            "label": "abstract (Round 2; Regular research papers; notification June 2027 (TBD))",
+            "at": "2027-04-05T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Round 2; Regular research papers; notification June 2027 (TBD))",
+            "at": "2027-04-12T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -10867,12 +11137,12 @@
           {
             "type": "abstract",
             "label": "abstract (Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.)",
-            "at": "2026-12-09T11:59:59.000Z"
+            "at": "2026-12-16T11:59:59.000Z"
           },
           {
             "type": "paper",
             "label": "paper (Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.)",
-            "at": "2026-12-16T11:59:59.000Z"
+            "at": "2026-12-23T11:59:59.000Z"
           },
           {
             "type": "notification",
@@ -11139,7 +11409,38 @@
         "date": "February 28-March 1, 2028",
         "place": "Seattle, WA, USA",
         "timezone": "AoE",
-        "deadlines": [],
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper (Spring deadline; USENIX preliminary CFP)",
+            "at": "2027-03-17T11:59:59.000Z"
+          },
+          {
+            "type": "rebuttal",
+            "label": "rebuttal (Spring deadline; USENIX preliminary CFP)",
+            "at": "2027-05-20T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Spring deadline; USENIX preliminary CFP)",
+            "at": "2027-06-04T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Fall deadline; USENIX preliminary CFP)",
+            "at": "2027-09-08T11:59:59.000Z"
+          },
+          {
+            "type": "rebuttal",
+            "label": "rebuttal (Fall deadline; USENIX preliminary CFP)",
+            "at": "2027-11-18T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Fall deadline; USENIX preliminary CFP)",
+            "at": "2027-12-08T11:59:59.000Z"
+          }
+        ],
         "source": "ccfddl"
       }
     ]
@@ -13201,6 +13502,36 @@
           }
         ],
         "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://sc27.supercomputing.org/",
+        "date": "November 14-19, 2027",
+        "place": "Denver, Colorado, USA",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract",
+            "at": "2027-03-26T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-04-02T11:59:59.000Z"
+          },
+          {
+            "type": "rebuttal",
+            "label": "rebuttal",
+            "at": "2027-06-04T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-07-02T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
       }
     ]
   },
@@ -15248,6 +15579,78 @@
       }
     ]
   },
+  "CHASE": {
+    "title": "CHASE",
+    "full": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+    "sub": "MX",
+    "rank": {
+      "ccf": "N",
+      "core": "N",
+      "thcpl": "N"
+    },
+    "editions": [
+      {
+        "year": 2025,
+        "link": "https://conferences.computer.org/chase2025/",
+        "date": "June 24-26, 2025",
+        "place": "Manhattan, New York City, USA",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2025-01-08T04:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2025-02-18T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      },
+      {
+        "year": 2026,
+        "link": "https://conferences.computer.org/chase2026/",
+        "date": "August 4-6, 2026",
+        "place": "Pittsburgh, PA, USA",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2026-02-17T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2026-03-31T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://conferences.computer.org/chase2027/",
+        "date": "August 2-5, 2027",
+        "place": "Chapel Hill, NC, USA",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-02-01T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-03-21T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      }
+    ]
+  },
   "Cloud": {
     "title": "Cloud",
     "full": "IEEE International Conference on Cloud Computing",
@@ -15387,6 +15790,46 @@
             "type": "paper",
             "label": "paper",
             "at": "2026-03-31T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
+      }
+    ]
+  },
+  "FTC": {
+    "title": "FTC",
+    "full": "Future Technologies Conference",
+    "sub": "MX",
+    "rank": {
+      "ccf": "N"
+    },
+    "editions": [
+      {
+        "year": 2027,
+        "link": "https://saiconference.com/FTC",
+        "date": "October 14-15, 2027",
+        "place": "Nice, France",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper (Round 1)",
+            "at": "2026-12-16T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Round 1)",
+            "at": "2027-01-16T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Round 2)",
+            "at": "2027-01-16T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Round 2)",
+            "at": "2027-02-16T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -15652,10 +16095,31 @@
       {
         "year": 2027,
         "link": "https://conferences.miccai.org/2027/en/",
-        "date": "September 26 - October 1, 2027",
+        "date": "September 28-30, 2027",
         "place": "Auckland, New Zealand",
-        "timezone": "UTC-8",
-        "deadlines": [],
+        "timezone": "PT",
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract",
+            "at": "2027-02-12T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-02-26T11:59:59.000Z"
+          },
+          {
+            "type": "rebuttal",
+            "label": "rebuttal",
+            "at": "2027-05-14T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-06-12T11:59:59.000Z"
+          }
+        ],
         "source": "ccfddl"
       },
       {
@@ -15712,7 +16176,7 @@
       {
         "year": 2027,
         "link": "https://mlsys.org/",
-        "date": "June 21-25, 2027",
+        "date": "June 22-24, 2027",
         "place": "Bellevue, Washington, USA",
         "timezone": "UTC",
         "deadlines": [
@@ -15923,7 +16387,7 @@
           {
             "type": "paper",
             "label": "paper (Round 2)",
-            "at": "2026-12-02T11:59:59.000Z"
+            "at": "2026-12-16T11:59:59.000Z"
           },
           {
             "type": "notification",
@@ -16987,6 +17451,31 @@
           }
         ],
         "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://iwqos2027.ieee-iwqos.org/",
+        "date": "June 7-9, 2027",
+        "place": "Atlanta, Georgia, United States",
+        "timezone": "UTC-5",
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract",
+            "at": "2027-01-25T05:00:00.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper",
+            "at": "2027-02-01T05:00:00.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-04-02T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
       }
     ]
   },
@@ -17593,8 +18082,8 @@
       },
       {
         "year": 2027,
-        "link": "https://nossdav.org/",
-        "date": "TBD",
+        "link": "https://nossdav.org/2027/",
+        "date": "April 2, 2027",
         "place": "Ghent, Belgium",
         "timezone": "AoE",
         "deadlines": [
@@ -18636,7 +19125,28 @@
         "date": "October 11-15, 2027",
         "place": "Atlanta, USA",
         "timezone": "AoE",
-        "deadlines": [],
+        "deadlines": [
+          {
+            "type": "abstract",
+            "label": "abstract (Cycle 1)",
+            "at": "2027-01-12T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Cycle 1)",
+            "at": "2027-01-16T11:59:59.000Z"
+          },
+          {
+            "type": "abstract",
+            "label": "abstract (Cycle 2)",
+            "at": "2027-04-13T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Cycle 2)",
+            "at": "2027-04-20T11:59:59.000Z"
+          }
+        ],
         "source": "ccfddl"
       }
     ]
@@ -19402,6 +19912,36 @@
           }
         ],
         "source": "ccfddl"
+      },
+      {
+        "year": 2027,
+        "link": "https://www.esorics2027.org/",
+        "date": "September 13-15, 2027",
+        "place": "Vienna, Austria",
+        "timezone": "AoE",
+        "deadlines": [
+          {
+            "type": "paper",
+            "label": "paper (Winter)",
+            "at": "2027-01-09T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Winter)",
+            "at": "2027-03-11T11:59:59.000Z"
+          },
+          {
+            "type": "paper",
+            "label": "paper (Spring)",
+            "at": "2027-04-21T11:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification (Spring)",
+            "at": "2027-06-13T11:59:59.000Z"
+          }
+        ],
+        "source": "ccfddl"
       }
     ]
   },
@@ -19676,7 +20216,7 @@
           {
             "type": "paper",
             "label": "paper",
-            "at": "2026-10-03T11:59:59.000Z"
+            "at": "2026-10-04T11:59:59.000Z"
           },
           {
             "type": "rebuttal",
@@ -20758,7 +21298,7 @@
           {
             "type": "notification",
             "label": "notification",
-            "at": "2027-02-02T11:59:59.000Z"
+            "at": "2026-12-17T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
@@ -23544,6 +24084,11 @@
             "type": "paper",
             "label": "paper",
             "at": "2026-12-08T22:59:59.000Z"
+          },
+          {
+            "type": "notification",
+            "label": "notification",
+            "at": "2027-03-17T11:59:59.000Z"
           }
         ],
         "source": "ccfddl"
