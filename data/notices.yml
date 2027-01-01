@@ -2,6 +2,12 @@
 
 - venue: ksbns
   venue_name: 한국뇌신경과학회 학술대회
+  title: '2 Call for Symposia for K-Brain 2027 (Deadline: 2027.1.10)'
+  url: https://www.ksbns.org/notice/Default.asp?bgbn=R&page=1&bidx=1995&sfield=&gtxt=&gbn=1&bcat=&ctop=MN0031&htop=MN0005&ptop=MN0005&sc=
+  first_seen: '2027-01-01'
+  hidden: false
+- venue: ksbns
+  venue_name: 한국뇌신경과학회 학술대회
   title: '1 Call for Symposia for K-Brain 2027 (Deadline: 2027.1.10)'
   url: https://www.ksbns.org/notice/Default.asp?bgbn=R&page=1&bidx=1995&sfield=&gtxt=&gbn=1&bcat=&ctop=MN0031&htop=MN0005&ptop=MN0005&sc=
   first_seen: '2026-11-17'

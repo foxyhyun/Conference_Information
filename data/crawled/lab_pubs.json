@@ -1,7 +1,15 @@
 {
   "source": "https://gistnpl.github.io/gist-neurophotonicslab/publication/",
-  "crawledAt": "2026-12-15T18:57:56.809Z",
+  "crawledAt": "2027-01-01T05:55:36.090Z",
   "items": [
+    {
+      "type": "journal",
+      "venue": "Journal of Neuroinflammation",
+      "year": 2026,
+      "title": "IGFBPL1 in DRG nociceptors drives neuropathic pain and neuroimmune crosstalk via IGF1R–ERK signaling",
+      "note": "Journal of Neuroinflammation (2026). Published online October 8, 2026. DOI: 10.1186/s12974-026-04055-z.",
+      "doi": "10.1186/s12974-026-04055-z"
+    },
     {
       "type": "journal",
       "venue": "Brain Stimulation",
@@ -187,6 +195,14 @@
       "doi": ""
     },
     {
+      "type": "conference",
+      "venue": "IEEE EMBC 2026",
+      "year": 2026,
+      "title": "Exercise-Induced Mitigation of Cortical Slowing and Stabilization of Beta-Burst Dynamics in a Parkinson's Disease Mouse Model",
+      "note": "2026 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC) (2026), 2304–2309. DOI: 10.1109/embc60369.2026.11837596.",
+      "doi": "10.1109/embc60369.2026.11837596"
+    },
+    {
       "type": "journal",
       "venue": "Neurophotonics (SPIE)",
       "year": 2025,
@@ -249,6 +265,14 @@
       "title": "Comments on high-speed mesoscale light-field microscopy",
       "note": "Vol. 2(2), Article 023001. DOI: 10.3788/AI.2025.30002",
       "doi": ""
+    },
+    {
+      "type": "journal",
+      "venue": "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control",
+      "year": 2025,
+      "title": "Machine Learning-Enhanced Skull-Universal Acoustic Hologram for Efficient Transcranial Ultrasound Neuromodulation Across Varied Rodent Skulls",
+      "note": "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control (2025) 72(1): 127–140. DOI: 10.1109/TUFFC.2024.3506913.",
+      "doi": "10.1109/TUFFC.2024.3506913"
     },
     {
       "type": "conference",
@@ -315,6 +339,14 @@
       "doi": ""
     },
     {
+      "type": "conference",
+      "venue": "Brain Stimulation",
+      "year": 2025,
+      "title": "Effects of Anodal tDCS on Corticomotor Activity and Connectivity During Grasping Force Discrimination: An fNIRS Study",
+      "note": "Brain Stimulation (2025) 18(1): 565–566. Conference abstract. DOI: 10.1016/j.brs.2024.12.1018.",
+      "doi": "10.1016/j.brs.2024.12.1018"
+    },
+    {
       "type": "journal",
       "venue": "Ophthalmology Science",
       "year": 2024,
@@ -363,6 +395,14 @@
       "doi": ""
     },
     {
+      "type": "conference",
+      "venue": "Optica Imaging Congress 2023",
+      "year": 2023,
+      "title": "Rolling Shutter Speckle Imaging for In Vivo Blood Flow Imaging",
+      "note": "Optica Imaging Congress 2023 (2023), CW5B.7. DOI: 10.1364/cosi.2023.cw5b.7.",
+      "doi": "10.1364/cosi.2023.cw5b.7"
+    },
+    {
       "type": "journal",
       "venue": "The Ocular Surface",
       "year": 2022,
@@ -383,8 +423,8 @@
       "venue": "Experimental Neurobiology",
       "year": 2022,
       "title": "Cranial and Spinal Window Preparation for in vivo Optical Neuroimaging in Rodents and Related Experimental Techniques",
-      "note": "Exp Neurobiol. 2022 Jun;31(3):131–146. DOI: 10.5607/en.2022.31.3.131",
-      "doi": ""
+      "note": "Experimental Neurobiology (2022) 31(3): 131–146. DOI: 10.5607/en22015.",
+      "doi": "10.5607/en22015"
     },
     {
       "type": "journal",
@@ -475,12 +515,20 @@
       "doi": ""
     },
     {
+      "type": "conference",
+      "venue": "Advanced Biomedical and Clinical Diagnostic and Surgical Guidance Systems XVIII",
+      "year": 2020,
+      "title": "Fast and sensitive delineation of brain tumor with clinically compatible moxifloxacin labeling and confocal microscopy (Conference Presentation)",
+      "note": "Advanced Biomedical and Clinical Diagnostic and Surgical Guidance Systems XVIII (2020). Conference presentation. DOI: 10.1117/12.2546056.",
+      "doi": "10.1117/12.2546056"
+    },
+    {
       "type": "journal",
       "venue": "Scientific Reports",
-      "year": null,
+      "year": 2019,
       "title": "Laser speckle decorrelation time-based platelet function testing in microfluidic system",
-      "note": "",
-      "doi": ""
+      "note": "Scientific Reports (2019) 9: 16514. DOI: 10.1038/s41598-019-52953-5.",
+      "doi": "10.1038/s41598-019-52953-5"
     },
     {
       "type": "journal",
@@ -491,19 +539,19 @@
       "doi": ""
     },
     {
+      "type": "journal",
+      "venue": "Biomedical Engineering Letters",
+      "year": 2019,
+      "title": "Photon mayhem: new directions in diagnostic and therapeutic photomedicine",
+      "note": "Biomedical Engineering Letters (2019) 9(3): 275–277. DOI: 10.1007/s13534-019-00125-9.",
+      "doi": "10.1007/s13534-019-00125-9"
+    },
+    {
       "type": "patent",
       "venue": "United States Patent Application",
       "year": 2019,
       "title": "Endoscope, Handpiece of Endoscope, Calibration Method for the Endoscope, Using Method for the Endoscope",
       "note": "Publication No.: US 2016/0242633 A1. Publication Date: August 25, 2016.",
-      "doi": ""
-    },
-    {
-      "type": "journal",
-      "venue": "Scientific Reports",
-      "year": 2019,
-      "title": "Planar coil-based contact-mode magnetic stimulation: synaptic responses in hippocampal slices and thermal considerations",
-      "note": "Scientific Reports (2018) 8:13423. DOI: 10.1038/s41598-018-31536-w.",
       "doi": ""
     },
     {
@@ -536,6 +584,670 @@
       "year": 2019,
       "title": "Multi-Spectral Fluorescence Imaging of Colon Dysplasia In Vivo Using a Multi-Spectral Endoscopy System",
       "note": "Translational Oncology (2019) 12(2): 226–235. DOI: 10.1016/j.tranon.2018.10.006.",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "IBRO Reports",
+      "year": 2019,
+      "title": "Comparison of pathophysiological changes of white matter and gray matter under focal ischemic stroke condition",
+      "note": "IBRO Reports (2019) 6: S238. Conference abstract. DOI: 10.1016/j.ibror.2019.07.741.",
+      "doi": "10.1016/j.ibror.2019.07.741"
+    },
+    {
+      "type": "conference",
+      "venue": "IBRO Reports",
+      "year": 2019,
+      "title": "Quantitative image analysis of Meibomian gland using deep learning in dry eye disease",
+      "note": "IBRO Reports (2019) 6: S265. Conference abstract. DOI: 10.1016/j.ibror.2019.07.823.",
+      "doi": "10.1016/j.ibror.2019.07.823"
+    },
+    {
+      "type": "conference",
+      "venue": "Clinical and Preclinical Optical Diagnostics II",
+      "year": 2019,
+      "title": "Label-free tumor detection with active infrared thermal laparoscopic system in a mouse tumor model",
+      "note": "Clinical and Preclinical Optical Diagnostics II (2019), Paper 11073_48. DOI: 10.1117/12.2526678.",
+      "doi": "10.1117/12.2526678"
+    },
+    {
+      "type": "conference",
+      "venue": "Biophotonics Congress: Optics in the Life Sciences 2019",
+      "year": 2019,
+      "title": "Optical Speckle Image Correlation Velocimetry (OSICV) - A New Quantitative Blood Flow Imaging Tool",
+      "note": "Biophotonics Congress: Optics in the Life Sciences Congress 2019 (BODA,BRAIN,NTM,OMA,OMP) (2019), DM3B.4. DOI: 10.1364/boda.2019.dm3b.4.",
+      "doi": "10.1364/boda.2019.dm3b.4"
+    },
+    {
+      "type": "journal",
+      "venue": "Scientific Reports",
+      "year": 2018,
+      "title": "Planar coil-based contact-mode magnetic stimulation: synaptic responses in hippocampal slices and thermal considerations",
+      "note": "Scientific Reports (2018) 8:13423. DOI: 10.1038/s41598-018-31536-w.",
+      "doi": "10.1038/s41598-018-31536-w"
+    },
+    {
+      "type": "journal",
+      "venue": "Scientific Reports",
+      "year": 2018,
+      "title": "Deep brain optical coherence tomography angiography in mice: in vivo , noninvasive imaging of hippocampal formation",
+      "note": "Scientific Reports (2018) 8: 11614. DOI: 10.1038/s41598-018-29975-6.",
+      "doi": "10.1038/s41598-018-29975-6"
+    },
+    {
+      "type": "journal",
+      "venue": "Advanced Functional Materials",
+      "year": 2018,
+      "title": "Colorectal Cancer Diagnosis Using Enzyme-Sensitive Ratiometric Fluorescence Dye and Antibody–Quantum Dot Conjugates for Multiplexed Detection",
+      "note": "Advanced Functional Materials (2018) 28(4): 1703450. DOI: 10.1002/adfm.201703450.",
+      "doi": "10.1002/adfm.201703450"
+    },
+    {
+      "type": "journal",
+      "venue": "Scientific Reports",
+      "year": 2018,
+      "title": "Endoscopic non-ablative fractional laser therapy in an orthotopic colon tumour model",
+      "note": "Scientific Reports (2018) 8: 1673. DOI: 10.1038/s41598-018-19792-2.",
+      "doi": "10.1038/s41598-018-19792-2"
+    },
+    {
+      "type": "journal",
+      "venue": "Journal of Visualized Experiments",
+      "year": 2018,
+      "title": "Visual Evoked Potential Recordings in Mice Using a Dry Non-invasive Multi-channel Scalp EEG Sensor",
+      "note": "Journal of Visualized Experiments (2018) (131): e56927. DOI: 10.3791/56927.",
+      "doi": "10.3791/56927"
+    },
+    {
+      "type": "journal",
+      "venue": "BioMedical Engineering OnLine",
+      "year": 2017,
+      "title": "Image-based quantitative analysis of tear film lipid layer thickness for meibomian gland evaluation",
+      "note": "BioMedical Engineering OnLine (2017) 16: 135. DOI: 10.1186/s12938-017-0426-8.",
+      "doi": "10.1186/s12938-017-0426-8"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2017,
+      "title": "Active thermodynamic contrast imaging for label-free tumor detection in a murine xenograft tumor model",
+      "note": "Biomedical Optics Express (2017) 8(11): 5013–5026. DOI: 10.1364/BOE.8.005013.",
+      "doi": "10.1364/BOE.8.005013"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2017,
+      "title": "In vivo study of optical speckle decorrelation time across depths in the mouse brain",
+      "note": "Biomedical Optics Express (2017) 8(11): 4855–4864. DOI: 10.1364/BOE.8.004855.",
+      "doi": "10.1364/BOE.8.004855"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Express",
+      "year": 2017,
+      "title": "High-speed dual-layer scanning photoacoustic microscopy using focus tunable lens modulation at resonant frequency",
+      "note": "Optics Express (2017) 25(22): 26427–26436. DOI: 10.1364/OE.25.026427.",
+      "doi": "10.1364/OE.25.026427"
+    },
+    {
+      "type": "journal",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "year": 2017,
+      "title": "Targeting CXCR4-dependent immunosuppressive Ly6C low monocytes improves antiangiogenic therapy in colorectal cancer",
+      "note": "Proceedings of the National Academy of Sciences (2017) 114(39): 10455–10460. DOI: 10.1073/pnas.1710754114.",
+      "doi": "10.1073/pnas.1710754114"
+    },
+    {
+      "type": "journal",
+      "venue": "Journal of Clinical Investigation",
+      "year": 2017,
+      "title": "Ly6C lo monocytes drive immunosuppression and confer resistance to anti-VEGFR2 cancer therapy",
+      "note": "Journal of Clinical Investigation (2017) 127(8): 3039–3051. DOI: 10.1172/jci93182.",
+      "doi": "10.1172/jci93182"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2017,
+      "title": "Brain tumor delineation enhanced by moxifloxacin-based two-photon/CARS combined microscopy",
+      "note": "Biomedical Optics Express (2017) 8(4): 2148–2161. DOI: 10.1364/BOE.8.002148.",
+      "doi": "10.1364/BOE.8.002148"
+    },
+    {
+      "type": "journal",
+      "venue": "Sensors",
+      "year": 2017,
+      "title": "Imaging of the Finger Vein and Blood Flow for Anti-Spoofing Authentication Using a Laser and a MEMS Scanner",
+      "note": "Sensors (2017) 17(4): 925. DOI: 10.3390/s17040925.",
+      "doi": "10.3390/s17040925"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2017,
+      "title": "Clinically compatible flexible wide-field multi-color fluorescence endoscopy with a porcine colon model",
+      "note": "Biomedical Optics Express (2017) 8(2): 764–775. DOI: 10.1364/BOE.8.000764.",
+      "doi": "10.1364/BOE.8.000764"
+    },
+    {
+      "type": "journal",
+      "venue": "Current Optics and Photonics",
+      "year": 2017,
+      "title": "Non-ablative Fractional Thulium Laser Irradiation Suppresses Early Tumor Growth",
+      "note": "Current Optics and Photonics (2017) 1(1): 51–59. DOI: 10.3807/COPP.2017.1.1.051.",
+      "doi": "10.3807/COPP.2017.1.1.051"
+    },
+    {
+      "type": "journal",
+      "venue": "Theranostics",
+      "year": 2017,
+      "title": "A High-Affinity Repebody for Molecular Imaging of EGFR-Expressing Malignant Tumors",
+      "note": "Theranostics (2017) 7(10): 2620–2633. DOI: 10.7150/thno.18096.",
+      "doi": "10.7150/thno.18096"
+    },
+    {
+      "type": "conference",
+      "venue": "IEEE EMBC 2017",
+      "year": 2017,
+      "title": "A pilot study of planar coil based magnetic stimulation using acute hippocampal slice in mice",
+      "note": "2017 39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) (2017), 1118–1121. DOI: 10.1109/embc.2017.8037025.",
+      "doi": "10.1109/embc.2017.8037025"
+    },
+    {
+      "type": "journal",
+      "venue": "Scientific Reports",
+      "year": 2016,
+      "title": "Moxifloxacin: Clinically compatible contrast agent for multiphoton imaging",
+      "note": "Scientific Reports (2016) 6: 27142. DOI: 10.1038/srep27142.",
+      "doi": "10.1038/srep27142"
+    },
+    {
+      "type": "journal",
+      "venue": "Scientific Reports",
+      "year": 2016,
+      "title": "Optical phase conjugation assisted scattering lens: variable focusing and 3D patterning",
+      "note": "Scientific Reports (2016) 6: 23494. DOI: 10.1038/srep23494.",
+      "doi": "10.1038/srep23494"
+    },
+    {
+      "type": "journal",
+      "venue": "Journal of the Optical Society of Korea",
+      "year": 2016,
+      "title": "Laser Speckle Contrast Imaging for Measuring Cerebral Blood Flow Changes Caused by Electrical Sensory Stimulation",
+      "note": "Journal of the Optical Society of Korea (2016) 20(1): 88–93. DOI: 10.3807/JOSK.2016.20.1.088.",
+      "doi": "10.3807/JOSK.2016.20.1.088"
+    },
+    {
+      "type": "conference",
+      "venue": "한국통신학회 학술대회논문집",
+      "year": 2016,
+      "title": "A New Feature Selection for EEG-based Biometric Identification System using Visual Evoked Potential",
+      "note": "한국통신학회 학술대회논문집 (2016): 1507–1508.",
+      "doi": ""
+    },
+    {
+      "type": "journal",
+      "venue": "Brain Stimulation",
+      "year": 2015,
+      "title": "Validation of Computational Studies for Electrical Brain Stimulation With Phantom Head Experiments",
+      "note": "Brain Stimulation (2015) 8(5): 914–925. DOI: 10.1016/j.brs.2015.06.009.",
+      "doi": "10.1016/j.brs.2015.06.009"
+    },
+    {
+      "type": "journal",
+      "venue": "Sensors and Actuators A: Physical",
+      "year": 2015,
+      "title": "Fiber optic Fabry–Perot pressure sensor based on lensed fiber and polymeric diaphragm",
+      "note": "Sensors and Actuators A: Physical (2015) 225: 25–32. DOI: 10.1016/j.sna.2015.01.023.",
+      "doi": "10.1016/j.sna.2015.01.023"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Express",
+      "year": 2015,
+      "title": "Holistic random encoding for imaging through multimode fibers",
+      "note": "Optics Express (2015) 23(5): 6705–6721. DOI: 10.1364/OE.23.006705.",
+      "doi": "10.1364/OE.23.006705"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2015,
+      "title": "In vivo wide-field reflectance/fluorescence imaging and polarization-sensitive optical coherence tomography of human oral cavity with a forward-viewing probe",
+      "note": "Biomedical Optics Express (2015) 6(2): 524–535. DOI: 10.1364/BOE.6.000524.",
+      "doi": "10.1364/BOE.6.000524"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2015,
+      "title": "Lensed fiber-optic probe design for efficient photon collection in scattering media",
+      "note": "Biomedical Optics Express (2015) 6(1): 191–210. DOI: 10.1364/BOE.6.000191.",
+      "doi": "10.1364/BOE.6.000191"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2015,
+      "title": "Relation between speckle decorrelation and optical phase conjugation (OPC)-based turbidity suppression through dynamic scattering media: a study on in vivo mouse skin",
+      "note": "Biomedical Optics Express (2015) 6(1): 72–85. DOI: 10.1364/BOE.6.000072.",
+      "doi": "10.1364/BOE.6.000072"
+    },
+    {
+      "type": "conference",
+      "venue": "2015 IEEE SENSORS",
+      "year": 2015,
+      "title": "Experimental validation of mouse EEG sensor through the analysis of visually evoked potential elicited by successive flash stimuli",
+      "note": "2015 IEEE SENSORS (2015), 1–4. DOI: 10.1109/icsens.2015.7370631.",
+      "doi": "10.1109/icsens.2015.7370631"
+    },
+    {
+      "type": "conference",
+      "venue": "IEEE-NANO 2015",
+      "year": 2015,
+      "title": "Random motion assisted charge identification of the liposome in planar electrophoretic trap with aqueous medium",
+      "note": "2015 IEEE 15th International Conference on Nanotechnology (IEEE-NANO) (2015), 796–800. DOI: 10.1109/nano.2015.7388732.",
+      "doi": "10.1109/nano.2015.7388732"
+    },
+    {
+      "type": "conference",
+      "venue": "Transducers 2015",
+      "year": 2015,
+      "title": "Micro electrical impedance spectroscopy (μEIS) with cell traps in various size for differentiation between normal and cancerous human urothelial cells",
+      "note": "2015 Transducers - 2015 18th International Conference on Solid-State Sensors, Actuators and Microsystems (TRANSDUCERS) (2015), 355–358. DOI: 10.1109/transducers.2015.7180934.",
+      "doi": "10.1109/transducers.2015.7180934"
+    },
+    {
+      "type": "conference",
+      "venue": "Brain Stimulation",
+      "year": 2015,
+      "title": "ABS-based brain phantom mold for validating the computational brain stimulation model",
+      "note": "Brain Stimulation (2015) 8(2): 425–426. Conference abstract. DOI: 10.1016/j.brs.2015.01.357.",
+      "doi": "10.1016/j.brs.2015.01.357"
+    },
+    {
+      "type": "conference",
+      "venue": "Proceedings of SPIE",
+      "year": 2015,
+      "title": "Light shift from ultraviolet to near infrared light: Cerenkov luminescence with gold nanocluster - near infrared (AuNc-NIR) conjugates",
+      "note": "Proceedings of SPIE (2015) 9328: 93280C. DOI: 10.1117/12.2080898.",
+      "doi": "10.1117/12.2080898"
+    },
+    {
+      "type": "conference",
+      "venue": "Proceedings of SPIE",
+      "year": 2015,
+      "title": "Multi-depth photoacoustic microscopy with a focus tunable lens",
+      "note": "Proceedings of SPIE (2015) 9323: 93233O. DOI: 10.1117/12.2076709.",
+      "doi": "10.1117/12.2076709"
+    },
+    {
+      "type": "journal",
+      "venue": "The Journal of Korean Institute of Communications and Information Sciences",
+      "year": 2014,
+      "title": "Recent Progress in Computational Imaging Through Turbid Media (불규칙 매체를 통한 컴퓨테이셔널 이미징의 최근 연구 동향)",
+      "note": "The Journal of Korean Institute of Communications and Information Sciences (2014) 39A(12): 764–770. DOI: 10.7840/KICS.2014.39A.12.764.",
+      "doi": "10.7840/KICS.2014.39A.12.764"
+    },
+    {
+      "type": "journal",
+      "venue": "ACS Nano",
+      "year": 2014,
+      "title": "Spraying Quantum Dot Conjugates in the Colon of Live Animals Enabled Rapid and Multiplex Cancer Diagnosis Using Endoscopy",
+      "note": "ACS Nano (2014) 8(9): 8896–8910. DOI: 10.1021/nn5009269.",
+      "doi": "10.1021/nn5009269"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Express",
+      "year": 2014,
+      "title": "Gradient index lens based combined two-photon microscopy and optical coherence tomography",
+      "note": "Optics Express (2014) 22(11): 12962–12970. DOI: 10.1364/OE.22.012962.",
+      "doi": "10.1364/OE.22.012962"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Express",
+      "year": 2014,
+      "title": "Speckle suppression via sparse representation for wide-field imaging through turbid media",
+      "note": "Optics Express (2014) 22(13): 16619–16628. DOI: 10.1364/OE.22.016619.",
+      "doi": "10.1364/OE.22.016619"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Optics Express",
+      "year": 2014,
+      "title": "Intravital imaging of mouse colonic adenoma using MMP-based molecular probes with multi-channel fluorescence endoscopy",
+      "note": "Biomedical Optics Express (2014) 5(5): 1677–1689. DOI: 10.1364/BOE.5.001677.",
+      "doi": "10.1364/BOE.5.001677"
+    },
+    {
+      "type": "journal",
+      "venue": "Journal of Cerebral Blood Flow & Metabolism",
+      "year": 2014,
+      "title": "A Rat Model of Photothrombotic Capsular Infarct with a Marked Motor Deficit: A Behavioral, Histologic, and microPET Study",
+      "note": "Journal of Cerebral Blood Flow & Metabolism (2014) 34(4): 683–689. DOI: 10.1038/jcbfm.2014.2.",
+      "doi": "10.1038/jcbfm.2014.2"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Letters",
+      "year": 2014,
+      "title": "Toward a miniature endomicroscope: pixelation-free and diffraction-limited imaging through a fiber bundle",
+      "note": "Optics Letters (2014) 39(7): 1921–1924. DOI: 10.1364/OL.39.001921.",
+      "doi": "10.1364/OL.39.001921"
+    },
+    {
+      "type": "journal",
+      "venue": "Methods in Molecular Biology",
+      "year": 2014,
+      "title": "Blood-Based Assay with Secreted Gaussia Luciferase to Monitor Tumor Metastasis",
+      "note": "Methods in Molecular Biology (2014) 1098: 145–151. DOI: 10.1007/978-1-62703-718-1_12.",
+      "doi": "10.1007/978-1-62703-718-1_12"
+    },
+    {
+      "type": "journal",
+      "venue": "Integrative Biology",
+      "year": 2014,
+      "title": "Intratumoral phenotypic heterogeneity as an encourager of cancer invasion",
+      "note": "Integrative Biology (2014) 6(7): 654–661. DOI: 10.1039/c4ib00022f.",
+      "doi": "10.1039/c4ib00022f"
+    },
+    {
+      "type": "conference",
+      "venue": "IEEE SENSORS 2014 Proceedings",
+      "year": 2014,
+      "title": "A non-invasive flexible multi-channel electrode for in vivo mouse EEG recording",
+      "note": "IEEE SENSORS 2014 Proceedings (2014), 1111–1114. DOI: 10.1109/icsens.2014.6985200.",
+      "doi": "10.1109/icsens.2014.6985200"
+    },
+    {
+      "type": "conference",
+      "venue": "IEEE SENSORS 2014 Proceedings",
+      "year": 2014,
+      "title": "Sensory-evoked potential using a non-invasive flexible multi-channel dry EEG electrode with vibration motor stimulation",
+      "note": "IEEE SENSORS 2014 Proceedings (2014), 519–522. DOI: 10.1109/icsens.2014.6985049.",
+      "doi": "10.1109/icsens.2014.6985049"
+    },
+    {
+      "type": "conference",
+      "venue": "CLEO 2014",
+      "year": 2014,
+      "title": "In Vivo Photothermal Optical Coherence Tomography of Targeted Mouse Brain Tumors using Gold Nanostars",
+      "note": "CLEO: 2014 (2014), SM4P.3. DOI: 10.1364/cleo_si.2014.sm4p.3.",
+      "doi": "10.1364/cleo_si.2014.sm4p.3"
+    },
+    {
+      "type": "conference",
+      "venue": "BIOINFORMATICS 2014",
+      "year": 2014,
+      "title": "Validation of Numerical Simulation for Subdural Cortical Stimulation - Using Spherical Phantoms and Anatomically Realistic Head Phantom",
+      "note": "Proceedings of the International Conference on Bioinformatics Models, Methods and Algorithms (2014), 136–141. DOI: 10.5220/0004796801360141.",
+      "doi": "10.5220/0004796801360141"
+    },
+    {
+      "type": "journal",
+      "venue": "Optical Fiber Technology",
+      "year": 2013,
+      "title": "Optical fibers for high-resolution in vivo microendoscopic fluorescence imaging",
+      "note": "Optical Fiber Technology (2013) 19(6): 760–771. DOI: 10.1016/j.yofte.2013.07.008.",
+      "doi": "10.1016/j.yofte.2013.07.008"
+    },
+    {
+      "type": "journal",
+      "venue": "Molecules and Cells",
+      "year": 2013,
+      "title": "Recent Advances in Nanobiotechnology and High-Throughput Molecular Techniques for Systems Biomedicine",
+      "note": "Molecules and Cells (2013) 36(6): 477–484. DOI: 10.1007/s10059-013-0304-6.",
+      "doi": "10.1007/s10059-013-0304-6"
+    },
+    {
+      "type": "journal",
+      "venue": "Applied Physics Letters",
+      "year": 2013,
+      "title": "Protein patterning utilizing region-specific control of wettability by surface modification under atmospheric pressure",
+      "note": "Applied Physics Letters (2013) 103(12): 123701. DOI: 10.1063/1.4821438.",
+      "doi": "10.1063/1.4821438"
+    },
+    {
+      "type": "journal",
+      "venue": "Journal of Biomedical Optics",
+      "year": 2013,
+      "title": "Combined two-photon microscopy and angiographic optical coherence tomography",
+      "note": "Journal of Biomedical Optics (2013) 18(8): 080502. DOI: 10.1117/1.JBO.18.8.080502.",
+      "doi": "10.1117/1.JBO.18.8.080502"
+    },
+    {
+      "type": "journal",
+      "venue": "Cell",
+      "year": 2013,
+      "title": "Targeting Placental Growth Factor/Neuropilin 1 Pathway Inhibits Growth and Spread of Medulloblastoma",
+      "note": "Cell (2013) 152(5): 1065–1076. DOI: 10.1016/j.cell.2013.01.036.",
+      "doi": "10.1016/j.cell.2013.01.036"
+    },
+    {
+      "type": "conference",
+      "venue": "Proceedings of SPIE",
+      "year": 2013,
+      "title": "Three-dimensional point spread function of surface plasmon-coupled emission microscopy",
+      "note": "Proceedings of SPIE (2013) 8879: 88790D. DOI: 10.1117/12.2018695.",
+      "doi": "10.1117/12.2018695"
+    },
+    {
+      "type": "journal",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "year": 2012,
+      "title": "Combined targeting of HER2 and VEGFR2 for effective treatment of HER2-amplified breast cancer brain metastases",
+      "note": "Proceedings of the National Academy of Sciences (2012) 109(45): E3119–E3127. DOI: 10.1073/pnas.1216078109.",
+      "doi": "10.1073/pnas.1216078109"
+    },
+    {
+      "type": "journal",
+      "venue": "IntraVital",
+      "year": 2012,
+      "title": "Video-rate resonant scanning multiphoton microscopy: An emerging technique for intravital imaging of the tumor microenvironment",
+      "note": "IntraVital (2012) 1(1): 60–68. DOI: 10.4161/intv.21557.",
+      "doi": "10.4161/intv.21557"
+    },
+    {
+      "type": "journal",
+      "venue": "Physics and High Technology",
+      "year": 2012,
+      "title": "Overcoming the Resolution Limit Using Striped Patterns: Structured Illumination Microscopy (줄무늬 패턴을 이용하여 분해능의 한계를 넘어서다: Structured Illumination Microscopy의 소개)",
+      "note": "Physics and High Technology (2012) 21(5): 21–26. DOI: 10.3938/phit.21.022.",
+      "doi": "10.3938/phit.21.022"
+    },
+    {
+      "type": "journal",
+      "venue": "Biomedical Engineering Letters",
+      "year": 2011,
+      "title": "Towards human clinical application of emerging optogenetics technology",
+      "note": "Biomedical Engineering Letters (2011) 1(4): 207–212. DOI: 10.1007/s13534-011-0039-2.",
+      "doi": "10.1007/s13534-011-0039-2"
+    },
+    {
+      "type": "journal",
+      "venue": "Cancer Discovery",
+      "year": 2011,
+      "title": "BIM Expression in Treatment-Naïve Cancers Predicts Responsiveness to Kinase Inhibitors",
+      "note": "Cancer Discovery (2011) 1(4): 352–365. DOI: 10.1158/2159-8290.cd-11-0106.",
+      "doi": "10.1158/2159-8290.cd-11-0106"
+    },
+    {
+      "type": "journal",
+      "venue": "Nature Reviews Clinical Oncology",
+      "year": 2011,
+      "title": "The biology of brain metastases—translation to new therapies",
+      "note": "Nature Reviews Clinical Oncology (2011) 8(6): 344–356. DOI: 10.1038/nrclinonc.2011.58.",
+      "doi": "10.1038/nrclinonc.2011.58"
+    },
+    {
+      "type": "journal",
+      "venue": "광학과 기술",
+      "year": 2011,
+      "title": "The Emergence of Super-resolution Optical Nanoscopy based-on Total Internal Reflection",
+      "note": "광학과 기술 (2011) 15(2): 36–41.",
+      "doi": ""
+    },
+    {
+      "type": "conference",
+      "venue": "대한기계학회 춘추학술대회",
+      "year": 2011,
+      "title": "Zooming in Cancer In Vivo : From whole-body molecular imaging to novel super-resolution microscopy :From whole-body molecular imaging to novel super-resolution microscopy",
+      "note": "대한기계학회 춘추학술대회 (2011): 4.",
+      "doi": ""
+    },
+    {
+      "type": "journal",
+      "venue": "Biophysical Journal",
+      "year": 2010,
+      "title": "A 3-D Model of Ligand Transport in a Deforming Extracellular Space",
+      "note": "Biophysical Journal (2010) 99(11): 3517–3525. DOI: 10.1016/j.bpj.2010.09.044.",
+      "doi": "10.1016/j.bpj.2010.09.044"
+    },
+    {
+      "type": "journal",
+      "venue": "The FASEB Journal",
+      "year": 2010,
+      "title": "An EGFR autocrine loop encodes a slow-reacting but dominant mode of mechanotransduction in a polarized epithelium",
+      "note": "The FASEB Journal (2010) 24(5): 1604–1615. DOI: 10.1096/fj.09-145367.",
+      "doi": "10.1096/fj.09-145367"
+    },
+    {
+      "type": "journal",
+      "venue": "Nature Methods",
+      "year": 2010,
+      "title": "In vivo wide-area cellular imaging by side-view endomicroscopy",
+      "note": "Nature Methods (2010) 7(4): 303–305. DOI: 10.1038/nmeth.1440.",
+      "doi": "10.1038/nmeth.1440"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Letters",
+      "year": 2010,
+      "title": "Surface-plasmon-coupled emission microscopy with a spiral phase plate",
+      "note": "Optics Letters (2010) 35(4): 517–519. DOI: 10.1364/OL.35.000517.",
+      "doi": "10.1364/OL.35.000517"
+    },
+    {
+      "type": "conference",
+      "venue": "Cancer Research",
+      "year": 2010,
+      "title": "Abstract LB-363: Inhibition of placental growth factor (PlGF) leads to regression of medulloblastoma",
+      "note": "Cancer Research (2010) 70(8 Suppl.): LB-363. Conference abstract. DOI: 10.1158/1538-7445.am10-lb-363.",
+      "doi": "10.1158/1538-7445.am10-lb-363"
+    },
+    {
+      "type": "conference",
+      "venue": "Biophysical Journal",
+      "year": 2010,
+      "title": "Sub-Diffraction Limited Wide Field Imaging and Microfabrication Based on Surface Plasmons",
+      "note": "Biophysical Journal (2010) 98(3): 180a. Conference abstract. DOI: 10.1016/j.bpj.2009.12.964.",
+      "doi": "10.1016/j.bpj.2009.12.964"
+    },
+    {
+      "type": "conference",
+      "venue": "Biomedical Optics and 3-D Imaging",
+      "year": 2010,
+      "title": "In Vivo Fluorescence Cellular Imaging by Side-view Endomicroscopy",
+      "note": "Biomedical Optics and 3-D Imaging (2010), BMD3. DOI: 10.1364/biomed.2010.bmd3.",
+      "doi": "10.1364/biomed.2010.bmd3"
+    },
+    {
+      "type": "journal",
+      "venue": "PLOS ONE",
+      "year": 2009,
+      "title": "Secreted Gaussia Luciferase as a Biomarker for Monitoring Tumor Progression and Treatment Response of Systemic Metastases",
+      "note": "PLOS ONE (2009) 4(12): e8316. DOI: 10.1371/journal.pone.0008316.",
+      "doi": "10.1371/journal.pone.0008316"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Letters",
+      "year": 2009,
+      "title": "Wide-field extended-resolution fluorescence microscopy with standing surface-plasmon-resonance waves",
+      "note": "Optics Letters (2009) 34(15): 2366–2368. DOI: 10.1364/OL.34.002366.",
+      "doi": "10.1364/OL.34.002366"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Letters",
+      "year": 2009,
+      "title": "Feasibility of in vivo imaging of fluorescent proteins using lifetime contrast",
+      "note": "Optics Letters (2009) 34(13): 2066–2068. DOI: 10.1364/OL.34.002066.",
+      "doi": "10.1364/OL.34.002066"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Express",
+      "year": 2008,
+      "title": "Quantification of three-dimensional dynamics of intercellular geometry under mechanical loading using a weighted directional adaptive-threshold method",
+      "note": "Optics Express (2008) 16(16): 12403–12414. DOI: 10.1364/OE.16.012403.",
+      "doi": "10.1364/OE.16.012403"
+    },
+    {
+      "type": "journal",
+      "venue": "Biophysical Journal",
+      "year": 2007,
+      "title": "Two-Dimensional Standing Wave Total Internal Reflection Fluorescence Microscopy: Superresolution Imaging of Single Molecular and Biological Specimens",
+      "note": "Biophysical Journal (2007) 93(5): 1747–1757. DOI: 10.1529/biophysj.106.097907.",
+      "doi": "10.1529/biophysj.106.097907"
+    },
+    {
+      "type": "journal",
+      "venue": "Applied Physics A",
+      "year": 2007,
+      "title": "Effects of using a metal layer in total internal reflection fluorescence microscopy",
+      "note": "Applied Physics A (2007) 89(2): 333–335. DOI: 10.1007/s00339-007-4119-1.",
+      "doi": "10.1007/s00339-007-4119-1"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Express",
+      "year": 2007,
+      "title": "Investigation of the point spread function of surface plasmon-coupled emission microscopy",
+      "note": "Optics Express (2007) 15(8): 4634–4646. DOI: 10.1364/OE.15.004634.",
+      "doi": "10.1364/OE.15.004634"
+    },
+    {
+      "type": "conference",
+      "venue": "Proceedings of SPIE",
+      "year": 2007,
+      "title": "Toward the standing wave surface plasmon resonance fluorescence microscopy",
+      "note": "Proceedings of SPIE (2007) 6450: 64500A. DOI: 10.1117/12.705720.",
+      "doi": "10.1117/12.705720"
+    },
+    {
+      "type": "journal",
+      "venue": "Optics Letters",
+      "year": 2006,
+      "title": "Extended resolution wide-field optical imaging: objective-launched standing-wave total internal reflection fluorescence microscopy",
+      "note": "Optics Letters (2006) 31(7): 945–947. DOI: 10.1364/OL.31.000945.",
+      "doi": "10.1364/OL.31.000945"
+    },
+    {
+      "type": "conference",
+      "venue": "Biomedical Optics",
+      "year": 2006,
+      "title": "Super-resolution Wide-field Imaging: Objective-launched Standing Wave Total Internal Reflection Fluorescence Microscopy",
+      "note": "Biomedical Optics (2006), TuI46. DOI: 10.1364/BIO.2006.TuI46.",
+      "doi": "10.1364/BIO.2006.TuI46"
+    },
+    {
+      "type": "journal",
+      "venue": "Transactions of the KSME, B",
+      "year": 1998,
+      "title": "The Interaction of Vortex and Premixed Flame with Consideration of Volume Expansion Effect (체적팽창효과를 고려한 예혼합화염과 와동의 상호작용에 관한 연구)",
+      "note": "대한기계학회논문집 B (1998) 22(12): 1669–1680. DOI: 10.22634/KSME-B.1998.22.12.1669.",
+      "doi": "10.22634/KSME-B.1998.22.12.1669"
+    },
+    {
+      "type": "conference",
+      "venue": "한국전산유체공학회 학술대회논문집",
+      "year": 1998,
+      "title": "체적팽창효과를 고려한 예혼합화염과 와동의 상호작용에 관한 연구",
+      "note": "한국전산유체공학회 학술대회논문집 (1998): 204–210.",
       "doi": ""
     }
   ]

@@ -52,35 +52,6 @@
     "rankings": "CCF: A, CORE: A*, THCPL: A",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://aaai.org/conference/aaai/aaai-25/",
-        "date": "February 25 - March 4, 2025",
-        "place": "Pennsylvania Convention Center, Philadelphia, USA",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission deadline",
-            "at": "2024-08-08T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2024-08-16T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author notification",
-            "at": "2024-12-10T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2024-12-20T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://aaai.org/conference/aaai/aaai-26/",
         "date": "January 20 - 27, 2026",
@@ -190,25 +161,6 @@
     "rankings": "CCF: B, CORE: A*, THCPL: B",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://aamas2025.org/",
-        "date": "May 19-23, 2025",
-        "place": "Detroit Marriott at the Renaissance Center, Detroit, Michigan",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2024-10-10T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2024-10-17T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://cyprusconferences.org/aamas2026/",
         "date": "May 25-29, 2026",
@@ -297,55 +249,6 @@
     "rankings": "CCF: A, CORE: A*, THCPL: A",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://2025.aclweb.org/",
-        "date": "July 27 - August 1, 2025",
-        "place": "Austria Center Vienna, Bruno-Kreisky-Platz 1, 1220 Wien, Austria",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-02-16T11:59:59.000Z"
-          },
-          {
-            "type": "other",
-            "label": "Author response period begins",
-            "at": "2025-03-28T11:59:59.000Z"
-          },
-          {
-            "type": "other",
-            "label": "Author response period ends",
-            "at": "2025-04-04T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "ARR reviews available",
-            "at": "2025-04-16T11:59:59.000Z"
-          },
-          {
-            "type": "other",
-            "label": "ARR commitment deadline",
-            "at": "2025-04-21T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author notification date",
-            "at": "2025-05-16T11:59:59.000Z"
-          },
-          {
-            "type": "other",
-            "label": "Withdrawal deadline",
-            "at": "2025-05-31T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2025-05-31T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://2026.aclweb.org/",
         "date": "July 2 - 7, 2026",
@@ -395,35 +298,6 @@
       "human-computer-interaction"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://acmmm2025.org/",
-        "date": "October 27-31, 2025",
-        "place": "Royal Dublin Convention Centre, Dublin, Ireland",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission for regular papers",
-            "at": "2025-04-05T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Regular paper submission (including supplementary materials, if applicable)",
-            "at": "2025-04-12T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period start",
-            "at": "2025-06-10T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period end",
-            "at": "2025-06-20T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://2026.acmmm.org/",
@@ -480,25 +354,6 @@
     "rankings": "CCF: C, CORE: A, THCPL: B",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://aistats.org/aistats2025",
-        "date": "May 3-5, 2025",
-        "place": "Splash Beach Resort",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission deadline",
-            "at": "2024-10-04T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Full paper submission deadline",
-            "at": "2024-10-11T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://virtual.aistats.org/Conferences/2026",
         "date": "May 2-5, 2026",
@@ -547,20 +402,6 @@
     ],
     "rankings": "CCF: C, CORE: B, THCPL: B",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://algorithmiclearningtheory.org/alt2025/",
-        "date": "February 24-27, 2025",
-        "place": "Politecnico di Milano, Milan, Italy",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper",
-            "at": "2024-10-01T09:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://algorithmiclearningtheory.org/alt2026/",
@@ -639,20 +480,6 @@
     "rankings": "CCF: N, CORE: B, THCPL: N",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://www.cec2025.org/",
-        "date": "June 8-12, 2025",
-        "place": "Hangzhou, China",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-01-16T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://attend.ieee.org/wcci-2026/",
         "date": "June 21-26, 2026",
@@ -705,25 +532,6 @@
       "human-computer-interaction"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://chi2025.acm.org/",
-        "date": "April 26 - May 01, 2025",
-        "place": "Pacifico Yokohama Conference Center, Yokohama, Japan",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract/Metadata Due",
-            "at": "2024-09-06T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Full Paper Due",
-            "at": "2024-09-13T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://chi2026.acm.org/",
@@ -844,35 +652,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://cikm2025.org/",
-        "date": "November 10-14, 2025",
-        "place": "COEX, Seoul, South Korea",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission deadline",
-            "at": "2025-05-17T11:59:00.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Full paper submission deadline",
-            "at": "2025-05-24T11:59:00.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author notification",
-            "at": "2025-08-05T11:59:00.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2025-08-28T11:59:00.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://cikm2026.diag.uniroma1.it/",
         "date": "November 7-11, 2026",
@@ -911,22 +690,7 @@
       "natural-language-processing"
     ],
     "rankings": "CCF: B, CORE: B, THCPL: B",
-    "editions": [
-      {
-        "year": 2025,
-        "link": "https://coling2025.org/",
-        "date": "Jan 19 - Jan 24, 2025",
-        "place": "Abu Dhabi National Exhibition Centre (ADNEC), Abu Dhabi, UAE",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2024-09-17T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      }
-    ]
+    "editions": []
   },
   "collas": {
     "title": "CoLLAs",
@@ -936,25 +700,6 @@
       "lifelong-learning"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://lifelong-ml.cc",
-        "date": "August 11-14, 2025",
-        "place": "Philadelphia, USA",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission deadline",
-            "at": "2025-02-27T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-03-04T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://lifelong-ml.cc",
@@ -985,45 +730,6 @@
     ],
     "rankings": "CCF: N, CORE: N, THCPL: N",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://colmweb.org/cfp.html",
-        "date": "October 7-10, 2025",
-        "place": "Palais des Congrès Montreal, Canada",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract Submission",
-            "at": "2025-03-23T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper Submission",
-            "at": "2025-03-29T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal Period Start",
-            "at": "2025-05-27T12:00:00.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal Period End",
-            "at": "2025-06-11T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Decision Notification",
-            "at": "2025-07-08T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-Ready Deadline",
-            "at": "2025-08-08T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://colmweb.org/",
@@ -1069,20 +775,6 @@
     "rankings": "CCF: B, CORE: A*, THCPL: A",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://learningtheory.org/colt2025/",
-        "date": "June 30 - July 4, 2025",
-        "place": "Lyon, France",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-02-06T21:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://learningtheory.org/colt2026/",
         "date": "June 29 - July 3, 2026",
@@ -1127,30 +819,6 @@
     "rankings": "CCF: B, CORE: A, THCPL: B",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://conll.org/",
-        "date": "July 31 - August 1, 2025",
-        "place": "Vienna, Austria",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-03-15T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Notification of acceptance",
-            "at": "2025-05-24T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready papers due",
-            "at": "2025-06-18T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://conll.org/",
         "date": "July 3-4, 2026",
@@ -1186,20 +854,6 @@
     "rankings": "CCF: N, CORE: N, THCPL: N",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://www.corl.org/",
-        "date": "September 27-30, 2025",
-        "place": "COEX Convention & Exhibition Center, Seoul, South Korea",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper",
-            "at": "2025-05-01T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://www.corl.org/",
         "date": "November 9-12, 2026",
@@ -1232,20 +886,6 @@
       "machine-learning"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://cpal.cc/",
-        "date": "March 24-27, 2025",
-        "place": "Simonyi Conference Center, Stanford University",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2024-11-26T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://cpal.cc/",
@@ -1326,25 +966,6 @@
     "rankings": "CCF: A, CORE: A*, THCPL: A",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
-        "date": "June 10-17, 2025",
-        "place": "Music City Center, Nashville, USA",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract",
-            "at": "2024-11-08T07:59:00.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper",
-            "at": "2024-11-15T07:59:00.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
         "date": "June 3-7, 2026",
@@ -1406,50 +1027,6 @@
     ],
     "rankings": "CCF: B, CORE: A, THCPL: N",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://ecai2025.org/deadlines/",
-        "date": "October 25-30, 2025",
-        "place": "Bologna Congress Center and The Engineering School (University of Bologna)",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract deadline",
-            "at": "2025-04-30T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-05-07T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period start",
-            "at": "2025-06-24T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period end",
-            "at": "2025-06-26T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author notification",
-            "at": "2025-07-11T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2025-08-27T11:59:59.000Z"
-          },
-          {
-            "type": "registration",
-            "label": "Early registration deadline",
-            "at": "2025-09-04T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://2026.ijcai.org/",
@@ -1582,25 +1159,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://ecir2025.eu/",
-        "date": "April 6 - April 10, 2025",
-        "place": "IMT School for Advanced Studies Lucca, Lucca, Italy",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract deadline",
-            "at": "2024-10-03T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2024-10-10T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://ecir2026.eu/",
         "date": "March 29 - April 2, 2026",
@@ -1709,25 +1267,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://ecmlpkdd.org/2025/",
-        "date": "September 15 - 19, 2025",
-        "place": "Alfândega Porto Congress Centre",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2025-03-08T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2025-03-15T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://ecmlpkdd.org/2026/",
         "date": "September 7 - 11, 2026",
@@ -1826,30 +1365,6 @@
     "rankings": "CCF: B, CORE: A*, THCPL: A",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://2025.emnlp.org/",
-        "date": "November 5 - 9, 2025",
-        "place": "Suzhou, China",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-07-05T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Notification of acceptance",
-            "at": "2025-09-25T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2025-10-09T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://2026.emnlp.org/",
         "date": "October 24 - 29, 2026",
@@ -1873,30 +1388,6 @@
     ],
     "rankings": "CCF: B, CORE: A*, THCPL: A",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://2025.emnlp.org/",
-        "date": "November 5-9, 2025",
-        "place": "Suzhou, China",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-07-05T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Notification of acceptance",
-            "at": "2025-09-10T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready submission",
-            "at": "2025-09-20T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://2026.emnlp.org/",
@@ -1931,20 +1422,6 @@
     ],
     "rankings": "CCF: N, CORE: B, THCPL: N",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://www.esann.org/",
-        "date": "April 23 - 25, 2025",
-        "place": "Bruges, Belgium",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2024-11-20T08:00:00.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://www.esann.org/",
@@ -1983,20 +1460,6 @@
       "computer-graphics"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://eg25.cs.ucl.ac.uk/",
-        "date": "May 12 - 16, 2025",
-        "place": "BFI Southbank",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2024-10-03T23:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://eg2026.github.io/",
@@ -2298,20 +1761,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://e-nns.org/icann2025/",
-        "date": "September, 9-12, 2025",
-        "place": "Kaunas, Lithuania",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Abstract and Full Paper Submission",
-            "at": "2025-03-30T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://e-nns.org/icann2026/",
         "date": "September 14-17, 2026",
@@ -2356,20 +1805,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://2025.ieeeicassp.org/",
-        "date": "April 6-11, 2025",
-        "place": "Hyderabad International Convention Center, Hyderabad, India",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper Submission",
-            "at": "2025-09-18T06:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://2026.ieeeicassp.org",
         "date": "May 4-8, 2026",
@@ -2393,47 +1828,7 @@
       "computer-vision"
     ],
     "rankings": "CCF: A, CORE: A*, THCPL: A",
-    "editions": [
-      {
-        "year": 2025,
-        "link": "https://iccv.thecvf.com/Conferences/2025",
-        "date": "October 19-25, 2025",
-        "place": "Hawaii Convention Center",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2025-03-04T09:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2025-03-08T09:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Reviews released",
-            "at": "2025-05-10T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period start",
-            "at": "2025-05-10T12:00:00.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period end",
-            "at": "2025-05-17T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Final decision",
-            "at": "2025-06-21T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      }
-    ]
+    "editions": []
   },
   "icdar": {
     "title": "ICDAR",
@@ -2443,40 +1838,6 @@
     ],
     "rankings": "CCF: C, CORE: A, THCPL: B",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://www.icdar2025.com/home",
-        "date": "September 17-21, 2025",
-        "place": "Wuhan, China",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2025-03-01T07:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2025-03-15T07:59:59.000Z"
-          },
-          {
-            "type": "supplementary",
-            "label": "Supplementary materials",
-            "at": "2025-03-20T07:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Acceptance notification",
-            "at": "2025-06-07T07:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2025-06-28T07:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://icdar2026.org/",
@@ -2534,30 +1895,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://www3.cs.stonybrook.edu/~icdm2025/index.html",
-        "date": "November 12 - 15, 2025",
-        "place": "Washington DC, USA",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Full Paper Submission",
-            "at": "2025-06-07T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author Notification",
-            "at": "2025-08-26T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera Ready Deadline",
-            "at": "2025-09-26T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "http://icdm2026.neu.edu.cn/",
         "date": "November 12 - 15, 2026",
@@ -2600,25 +1937,6 @@
       "representation-learning"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://iclr.cc/Conferences/2025",
-        "date": "April 24-28, 2025",
-        "place": "Singapore EXPO - 1 Expo Drive, Singapore",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract Submission",
-            "at": "2024-09-28T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper Submission",
-            "at": "2024-10-02T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://iclr.cc/Conferences/2026",
@@ -2698,45 +2016,6 @@
     "rankings": "CCF: A, CORE: A*, THCPL: A",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://icml.cc/Conferences/2025",
-        "date": "July 13-19, 2025",
-        "place": "Vancouver Convention Center",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract Submission",
-            "at": "2025-01-24T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper Submission",
-            "at": "2025-01-31T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Reviews Released",
-            "at": "2025-03-26T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Author Response Deadline",
-            "at": "2025-04-01T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author Notification",
-            "at": "2025-05-02T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera Ready Deadline",
-            "at": "2025-06-10T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://icml.cc/Conferences/2026/CallForPapers",
         "date": "July 6-11, 2026",
@@ -2781,30 +2060,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://icomp.cc/",
-        "date": "September 11-13, 2025",
-        "place": "Yerevan, Armenia",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2025-04-06T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2025-04-16T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Paper decision notification",
-            "at": "2025-07-11T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://icomp.cc/",
         "date": "September 11-13, 2026",
@@ -2824,20 +2079,6 @@
       "machine-learning"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://2025.ieee-icra.org",
-        "date": "May 19 - 23, 2025",
-        "place": "Georgia World Congress Center, Atlanta, USA",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper Submission",
-            "at": "2024-09-16T07:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://2026.ieee-icra.org/",
@@ -2897,30 +2138,6 @@
     "rankings": "CCF: A, CORE: A*, THCPL: B",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://2025.ijcai.org/",
-        "date": "August 16-22, 2025",
-        "place": "Palais des congrès, Montreal",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission deadline",
-            "at": "2025-01-17T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Full paper submission deadline",
-            "at": "2025-01-24T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Paper notification",
-            "at": "2025-04-29T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://2026.ijcai.org/",
         "date": "August 15-21, 2026",
@@ -2973,27 +2190,7 @@
     "tags": [
       "natural-language-processing"
     ],
-    "editions": [
-      {
-        "year": 2025,
-        "link": "https://2025.aaclnet.org/",
-        "date": "December 20-24, 2025",
-        "place": "Mumbai, India",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract",
-            "at": "2025-07-29T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper",
-            "at": "2025-07-29T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      }
-    ]
+    "editions": []
   },
   "ijcnn": {
     "title": "IJCNN",
@@ -3003,30 +2200,6 @@
     ],
     "rankings": "CCF: C, CORE: B, THCPL: B",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://2025.ijcnn.org/",
-        "date": "June 30 - July 5, 2025",
-        "place": "Rome, Italy",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper Submission",
-            "at": "2025-01-31T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Paper Acceptance Notification",
-            "at": "2025-04-01T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-Ready Paper Submission",
-            "at": "2025-05-02T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://attend.ieee.org/wcci-2026/",
@@ -3144,30 +2317,6 @@
     "rankings": "CCF: C, CORE: A, THCPL: B",
     "editions": [
       {
-        "year": 2025,
-        "link": "http://www.iros25.org/",
-        "date": "October 19-25, 2025",
-        "place": "Hangzhou International Expo Center (HIEC)",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-03-03T07:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Notification of acceptance",
-            "at": "2025-07-01T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Final paper submission deadline",
-            "at": "2025-08-01T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://2026.ieee-iros.org/",
         "date": "September 27 - October 1, 2026",
@@ -3251,40 +2400,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://kdd2025.kdd.org/",
-        "date": "August 3 - 7, 2025",
-        "place": "Toronto Convention Centre",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2025-02-04T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2025-02-11T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period start",
-            "at": "2025-04-05T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Rebuttal period end",
-            "at": "2025-04-19T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Notification",
-            "at": "2025-05-17T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://kdd2026.kdd.org/",
         "date": "August 9 - 13, 2026",
@@ -3352,32 +2467,7 @@
       "machine-learning"
     ],
     "rankings": "CCF: C, CORE: C, THCPL: N",
-    "editions": [
-      {
-        "year": 2025,
-        "link": "https://ksem2025.scimeeting.cn/",
-        "date": "August 4-7, 2025",
-        "place": "Wynn Palace",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-03-21T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Acceptance notification",
-            "at": "2025-05-31T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2025-06-16T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      }
-    ]
+    "editions": []
   },
   "lrec": {
     "title": "LREC",
@@ -3421,30 +2511,6 @@
       "mathematics"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://mathai.club",
-        "date": "March, 24-28, 2025",
-        "place": "Sirius International Mathematics Center, Sirius",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission deadline",
-            "at": "2025-02-15T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Full paper submission deadline",
-            "at": "2025-02-20T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Decision notification",
-            "at": "2025-03-11T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://mathai.club",
@@ -3541,20 +2607,6 @@
     "rankings": "CCF: B, CORE: A, THCPL: B",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://2025.naacl.org/",
-        "date": "April 29-May 4, 2025",
-        "place": "Albuquerque, New Mexico",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper",
-            "at": "2024-10-16T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2027,
         "link": "https://2027.naacl.org/",
         "date": "June 1-5, 2027",
@@ -3577,50 +2629,6 @@
       "machine-learning"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://neurips.cc/",
-        "date": "November 30 - December 7, 2025",
-        "place": "San Diego Convention Center, USA & Hilton Mexico City Reforma, Mexico",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission deadline",
-            "at": "2025-05-12T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission deadline",
-            "at": "2025-05-16T11:59:59.000Z"
-          },
-          {
-            "type": "supplementary",
-            "label": "Supplementary materials deadline",
-            "at": "2025-05-23T11:59:59.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Author rebuttal begins",
-            "at": "2025-07-24T12:00:00.000Z"
-          },
-          {
-            "type": "rebuttal",
-            "label": "Author rebuttal ends",
-            "at": "2025-07-31T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author notification",
-            "at": "2025-09-19T11:59:59.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera-ready deadline",
-            "at": "2025-10-24T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://neurips.cc/",
@@ -3710,30 +2718,6 @@
     ],
     "editions": [
       {
-        "year": 2025,
-        "link": "https://rl-conference.cc/",
-        "date": "August 5 - 9, 2025",
-        "place": "Centennial Centre for Interdisciplinary Science (CCIS), University of Alberta",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2025-02-22T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2025-03-01T11:59:59.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Author notification",
-            "at": "2025-05-10T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://rl-conference.cc/",
         "date": "August 15 - 18, 2026",
@@ -3774,25 +2758,6 @@
     ],
     "rankings": "CCF: N, CORE: A*, THCPL: A",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://roboticsconference.org",
-        "date": "June 21-25, 2025",
-        "place": "University of Southern California",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract Submission",
-            "at": "2025-01-18T11:59:59.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper Submission",
-            "at": "2025-01-25T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://roboticsconference.org",
@@ -3883,65 +2848,6 @@
       "machine-learning"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://sgp2025.my.canva.site/",
-        "date": "June 30-July 4, 2025",
-        "place": "Bizkaia Aretoa, Bilbao, Spain",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission (Round 1)",
-            "at": "2025-02-04T23:59:00.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission (Round 1)",
-            "at": "2025-02-07T23:59:00.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Notification of acceptance (Round 1)",
-            "at": "2025-03-15T23:59:00.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Revised version due (Round 1)",
-            "at": "2025-03-29T23:59:00.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera ready due (Round 1)",
-            "at": "2025-04-05T23:59:00.000Z"
-          },
-          {
-            "type": "abstract",
-            "label": "Abstract submission (Round 2)",
-            "at": "2025-04-08T23:59:00.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission (Round 2)",
-            "at": "2025-04-11T23:59:00.000Z"
-          },
-          {
-            "type": "notification",
-            "label": "Notification of acceptance (Round 2)",
-            "at": "2025-05-16T23:59:00.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Revised version due (Round 2)",
-            "at": "2025-05-30T23:59:00.000Z"
-          },
-          {
-            "type": "camera_ready",
-            "label": "Camera ready due (Round 2)",
-            "at": "2025-06-06T23:59:00.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://sgp26.org/",
@@ -4057,25 +2963,6 @@
       "computer-graphics"
     ],
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://s2025.siggraph.org/",
-        "date": "August 10-14, 2025",
-        "place": "Convention Centre, Vancouver, Canada",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Submission form and conflicts deadline",
-            "at": "2025-01-16T22:00:00.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper deadline",
-            "at": "2025-01-23T22:00:00.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://s2026.siggraph.org/",
@@ -4227,20 +3114,6 @@
     "rankings": "CCF: B, CORE: A, THCPL: B",
     "editions": [
       {
-        "year": 2025,
-        "link": "https://www.auai.org/uai2025/",
-        "date": "July 21-25, 2025",
-        "place": "Rio de Janeiro, Brazil",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper",
-            "at": "2025-02-11T11:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
-      {
         "year": 2026,
         "link": "https://www.auai.org/uai2026/",
         "date": "August 17-21, 2025",
@@ -4266,20 +3139,6 @@
     ],
     "rankings": "CCF: N, CORE: A, THCPL: N",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://wacv2025.thecvf.com/",
-        "date": "February 28 - March 4, 2025",
-        "place": "JW Marriott Starpass in Tucson, Arizona, USA",
-        "deadlines": [
-          {
-            "type": "paper",
-            "label": "Paper Submission Deadline",
-            "at": "2024-07-16T06:59:59.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://wacv.thecvf.com/",
@@ -4419,25 +3278,6 @@
     ],
     "rankings": "CCF: B, CORE: A*, THCPL: B",
     "editions": [
-      {
-        "year": 2025,
-        "link": "https://www.wsdm-conference.org/2025/",
-        "date": "March 10-14, 2025",
-        "place": "Hannover Congress Center, Hannover, Germany",
-        "deadlines": [
-          {
-            "type": "abstract",
-            "label": "Abstract submission",
-            "at": "2024-08-08T11:59:00.000Z"
-          },
-          {
-            "type": "paper",
-            "label": "Paper submission",
-            "at": "2024-08-15T11:59:00.000Z"
-          }
-        ],
-        "source": "hf"
-      },
       {
         "year": 2026,
         "link": "https://wsdm-conference.org/2026/",
