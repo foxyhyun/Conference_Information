@@ -105,3 +105,16 @@
   status: new
   discovered: '2026-11-17'
   hidden: true
+- id: auto-3dv
+  name: 3DV
+  full: International Conference on 3D Vision
+  fields:
+    - dl
+  region: intl
+  link: https://3dvconf.github.io/2027/
+  sources:
+    hf: 3dv
+  metrics: {}
+  status: new
+  discovered: '2027-01-01'
+  hidden: false
